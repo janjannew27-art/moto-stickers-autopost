@@ -1,5 +1,23 @@
 {
-  "used_topics": [],
-  "recent_scenes": [],
-  "uploads": []
+  "used_topics": [
+    "REACT vs THINK vs CONTROL"
+  ],
+  "recent_scenes": [
+    "laser_gates"
+  ],
+  "uploads": [
+    {
+      "timestamp_utc": "2026-12-18T18:22:52.126907+00:00",
+      "topic": "REACT vs THINK vs CONTROL",
+      "scene": "laser_gates",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "EfxoTXb7KOQ",
+        "url": "https://www.youtube.com/shorts/EfxoTXb7KOQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/https://www.facebook.com/profile.php?id=61592499360578/video_reels"
+      }
+    }
+  ]
 }
