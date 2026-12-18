@@ -2,12 +2,14 @@
   "used_topics": [
     "REACT vs THINK vs CONTROL",
     "MOOD vs MOTIVATION vs ROUTINE",
-    "DREAM vs DARE vs DEDICATE"
+    "DREAM vs DARE vs DEDICATE",
+    "WISH vs WORK vs WIN"
   ],
   "recent_scenes": [
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -44,6 +46,19 @@
       "youtube": {
         "video_id": "l5fiNsPQS9A",
         "url": "https://www.youtube.com/shorts/l5fiNsPQS9A"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T20:29:33.558217+00:00",
+      "topic": "WISH vs WORK vs WIN",
+      "scene": "steep_climb",
+      "accent": "Gold",
+      "youtube": {
+        "video_id": "Pnm5E7hTDbQ",
+        "url": "https://www.youtube.com/shorts/Pnm5E7hTDbQ"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
