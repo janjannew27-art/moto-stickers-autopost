@@ -1,9 +1,11 @@
 {
   "used_topics": [
-    "REACT vs THINK vs CONTROL"
+    "REACT vs THINK vs CONTROL",
+    "MOOD vs MOTIVATION vs ROUTINE"
   ],
   "recent_scenes": [
-    "laser_gates"
+    "laser_gates",
+    "moving_platforms"
   ],
   "uploads": [
     {
@@ -14,6 +16,19 @@
       "youtube": {
         "video_id": "EfxoTXb7KOQ",
         "url": "https://www.youtube.com/shorts/EfxoTXb7KOQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/https://www.facebook.com/profile.php?id=61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T18:27:07.740134+00:00",
+      "topic": "MOOD vs MOTIVATION vs ROUTINE",
+      "scene": "moving_platforms",
+      "accent": "Blue",
+      "youtube": {
+        "video_id": "3VPpJ-zl2Bc",
+        "url": "https://www.youtube.com/shorts/3VPpJ-zl2Bc"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/https://www.facebook.com/profile.php?id=61592499360578/video_reels"
