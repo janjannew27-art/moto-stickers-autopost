@@ -1,11 +1,13 @@
 {
   "used_topics": [
     "REACT vs THINK vs CONTROL",
-    "MOOD vs MOTIVATION vs ROUTINE"
+    "MOOD vs MOTIVATION vs ROUTINE",
+    "DREAM vs DARE vs DEDICATE"
   ],
   "recent_scenes": [
     "laser_gates",
-    "moving_platforms"
+    "moving_platforms",
+    "rising_water"
   ],
   "uploads": [
     {
@@ -32,6 +34,19 @@
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/https://www.facebook.com/profile.php?id=61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T18:34:38.615317+00:00",
+      "topic": "DREAM vs DARE vs DEDICATE",
+      "scene": "rising_water",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "l5fiNsPQS9A",
+        "url": "https://www.youtube.com/shorts/l5fiNsPQS9A"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
     }
   ]
