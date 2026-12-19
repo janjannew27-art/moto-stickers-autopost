@@ -4,14 +4,16 @@
     "MOOD vs MOTIVATION vs ROUTINE",
     "DREAM vs DARE vs DEDICATE",
     "WISH vs WORK vs WIN",
-    "CRASH vs COAST vs CLIMB"
+    "CRASH vs COAST vs CLIMB",
+    "DOUBT vs PLAN vs ACTION"
   ],
   "recent_scenes": [
     "laser_gates",
     "moving_platforms",
     "rising_water",
     "steep_climb",
-    "moving_trains"
+    "moving_trains",
+    "collapsing_bridge"
   ],
   "uploads": [
     {
@@ -74,6 +76,19 @@
       "youtube": {
         "video_id": "egkNc09waBY",
         "url": "https://www.youtube.com/shorts/egkNc09waBY"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T04:33:41.501051+00:00",
+      "topic": "DOUBT vs PLAN vs ACTION",
+      "scene": "collapsing_bridge",
+      "accent": "Blue",
+      "youtube": {
+        "video_id": "9YmHXGwuqe0",
+        "url": "https://www.youtube.com/shorts/9YmHXGwuqe0"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
