@@ -7,7 +7,8 @@
     "CRASH vs COAST vs CLIMB",
     "DOUBT vs PLAN vs ACTION",
     "COPY vs CREATE vs INNOVATE",
-    "NOISE vs SILENCE vs FOCUS"
+    "NOISE vs SILENCE vs FOCUS",
+    "SLEEP vs GRIND vs CONQUER"
   ],
   "recent_scenes": [
     "laser_gates",
@@ -17,7 +18,8 @@
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
-    "rolling_boulder"
+    "rolling_boulder",
+    "breaking_bridge"
   ],
   "uploads": [
     {
@@ -119,6 +121,19 @@
       "youtube": {
         "video_id": "9CU8-m_P7FQ",
         "url": "https://www.youtube.com/shorts/9CU8-m_P7FQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T16:29:37.611722+00:00",
+      "topic": "SLEEP vs GRIND vs CONQUER",
+      "scene": "breaking_bridge",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "02liaLJiKf0",
+        "url": "https://www.youtube.com/shorts/02liaLJiKf0"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
