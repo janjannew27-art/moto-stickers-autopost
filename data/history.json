@@ -6,7 +6,8 @@
     "WISH vs WORK vs WIN",
     "CRASH vs COAST vs CLIMB",
     "DOUBT vs PLAN vs ACTION",
-    "COPY vs CREATE vs INNOVATE"
+    "COPY vs CREATE vs INNOVATE",
+    "NOISE vs SILENCE vs FOCUS"
   ],
   "recent_scenes": [
     "laser_gates",
@@ -15,7 +16,8 @@
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
-    "falling_floor"
+    "falling_floor",
+    "rolling_boulder"
   ],
   "uploads": [
     {
@@ -104,6 +106,19 @@
       "youtube": {
         "video_id": "5xjdB08OMFU",
         "url": "https://www.youtube.com/shorts/5xjdB08OMFU"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-19T12:37:24.122336+00:00",
+      "topic": "NOISE vs SILENCE vs FOCUS",
+      "scene": "rolling_boulder",
+      "accent": "Cyan",
+      "youtube": {
+        "video_id": "9CU8-m_P7FQ",
+        "url": "https://www.youtube.com/shorts/9CU8-m_P7FQ"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
