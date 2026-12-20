@@ -10,7 +10,8 @@
     "NOISE vs SILENCE vs FOCUS",
     "SLEEP vs GRIND vs CONQUER",
     "LUCK vs MONEY vs DISCIPLINE",
-    "FORGET vs FORGIVE vs FORWARD"
+    "FORGET vs FORGIVE vs FORWARD",
+    "FAKE vs FLEX vs FOUNDATION"
   ],
   "recent_scenes": [
     "laser_gates",
@@ -23,7 +24,8 @@
     "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
-    "wall_breaker"
+    "wall_breaker",
+    "burning_rope"
   ],
   "uploads": [
     {
@@ -164,6 +166,19 @@
       "youtube": {
         "video_id": "oFl06Ihu8Bw",
         "url": "https://www.youtube.com/shorts/oFl06Ihu8Bw"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T04:33:22.586493+00:00",
+      "topic": "FAKE vs FLEX vs FOUNDATION",
+      "scene": "burning_rope",
+      "accent": "Orange",
+      "youtube": {
+        "video_id": "qKgAwiWmmtM",
+        "url": "https://www.youtube.com/shorts/qKgAwiWmmtM"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
