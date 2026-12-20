@@ -13,10 +13,10 @@
     "FORGET vs FORGIVE vs FORWARD",
     "FAKE vs FLEX vs FOUNDATION",
     "ENVY vs ADMIRE vs OUTWORK",
-    "BREAK vs BEND vs UNBREAKABLE"
+    "BREAK vs BEND vs UNBREAKABLE",
+    "QUIT vs TRY vs OBSESS"
   ],
   "recent_scenes": [
-    "rising_water",
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
@@ -27,7 +27,8 @@
     "wall_breaker",
     "burning_rope",
     "laser_gates",
-    "moving_platforms"
+    "moving_platforms",
+    "rising_water"
   ],
   "uploads": [
     {
@@ -207,6 +208,19 @@
       "youtube": {
         "video_id": "V-LkV7lewLE",
         "url": "https://www.youtube.com/shorts/V-LkV7lewLE"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T16:49:47.033301+00:00",
+      "topic": "QUIT vs TRY vs OBSESS",
+      "scene": "rising_water",
+      "accent": "Gold",
+      "youtube": {
+        "video_id": "Pui8XXm1L40",
+        "url": "https://www.youtube.com/shorts/Pui8XXm1L40"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
