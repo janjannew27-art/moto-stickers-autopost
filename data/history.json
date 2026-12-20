@@ -14,10 +14,10 @@
     "FAKE vs FLEX vs FOUNDATION",
     "ENVY vs ADMIRE vs OUTWORK",
     "BREAK vs BEND vs UNBREAKABLE",
-    "QUIT vs TRY vs OBSESS"
+    "QUIT vs TRY vs OBSESS",
+    "SHY vs BOLD vs FEARLESS"
   ],
   "recent_scenes": [
-    "steep_climb",
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
@@ -28,7 +28,8 @@
     "burning_rope",
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -221,6 +222,19 @@
       "youtube": {
         "video_id": "Pui8XXm1L40",
         "url": "https://www.youtube.com/shorts/Pui8XXm1L40"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T20:46:24.326585+00:00",
+      "topic": "SHY vs BOLD vs FEARLESS",
+      "scene": "steep_climb",
+      "accent": "Blue",
+      "youtube": {
+        "video_id": "yFtQFJXi-eU",
+        "url": "https://www.youtube.com/shorts/yFtQFJXi-eU"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
