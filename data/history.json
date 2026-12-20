@@ -11,10 +11,10 @@
     "SLEEP vs GRIND vs CONQUER",
     "LUCK vs MONEY vs DISCIPLINE",
     "FORGET vs FORGIVE vs FORWARD",
-    "FAKE vs FLEX vs FOUNDATION"
+    "FAKE vs FLEX vs FOUNDATION",
+    "ENVY vs ADMIRE vs OUTWORK"
   ],
   "recent_scenes": [
-    "laser_gates",
     "moving_platforms",
     "rising_water",
     "steep_climb",
@@ -25,7 +25,8 @@
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
-    "burning_rope"
+    "burning_rope",
+    "laser_gates"
   ],
   "uploads": [
     {
@@ -179,6 +180,19 @@
       "youtube": {
         "video_id": "qKgAwiWmmtM",
         "url": "https://www.youtube.com/shorts/qKgAwiWmmtM"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:38:17.772305+00:00",
+      "topic": "ENVY vs ADMIRE vs OUTWORK",
+      "scene": "laser_gates",
+      "accent": "Green",
+      "youtube": {
+        "video_id": "FJq_2gpSTDY",
+        "url": "https://www.youtube.com/shorts/FJq_2gpSTDY"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
