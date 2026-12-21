@@ -20,10 +20,10 @@
     "ZERO vs ONE vs ONE HUNDRED",
     "START vs STOP vs FINISH",
     "FEAR vs PRIDE vs GRIT",
-    "COMFORT vs HUSTLE vs MASTERY"
+    "COMFORT vs HUSTLE vs MASTERY",
+    "RUSH vs PACE vs ENDURE"
   ],
   "recent_scenes": [
-    "spike_pit",
     "wall_breaker",
     "burning_rope",
     "laser_gates",
@@ -34,7 +34,8 @@
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
-    "breaking_bridge"
+    "breaking_bridge",
+    "spike_pit"
   ],
   "uploads": [
     {
@@ -305,6 +306,19 @@
       "youtube": {
         "video_id": "KbtfdJmTjRQ",
         "url": "https://www.youtube.com/shorts/KbtfdJmTjRQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T20:33:50.428064+00:00",
+      "topic": "RUSH vs PACE vs ENDURE",
+      "scene": "spike_pit",
+      "accent": "Blue",
+      "youtube": {
+        "video_id": "V2JCzXiiM-0",
+        "url": "https://www.youtube.com/shorts/V2JCzXiiM-0"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
