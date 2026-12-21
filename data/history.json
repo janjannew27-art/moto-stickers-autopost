@@ -15,10 +15,10 @@
     "ENVY vs ADMIRE vs OUTWORK",
     "BREAK vs BEND vs UNBREAKABLE",
     "QUIT vs TRY vs OBSESS",
-    "SHY vs BOLD vs FEARLESS"
+    "SHY vs BOLD vs FEARLESS",
+    "STRESS vs BREATHE vs EXECUTE"
   ],
   "recent_scenes": [
-    "moving_trains",
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
@@ -29,7 +29,8 @@
     "laser_gates",
     "moving_platforms",
     "rising_water",
-    "steep_climb"
+    "steep_climb",
+    "moving_trains"
   ],
   "uploads": [
     {
@@ -235,6 +236,19 @@
       "youtube": {
         "video_id": "yFtQFJXi-eU",
         "url": "https://www.youtube.com/shorts/yFtQFJXi-eU"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T01:05:19.452495+00:00",
+      "topic": "STRESS vs BREATHE vs EXECUTE",
+      "scene": "moving_trains",
+      "accent": "Orange",
+      "youtube": {
+        "video_id": "cDczfo3QME4",
+        "url": "https://www.youtube.com/shorts/cDczfo3QME4"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
