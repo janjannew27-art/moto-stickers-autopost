@@ -19,10 +19,10 @@
     "STRESS vs BREATHE vs EXECUTE",
     "ZERO vs ONE vs ONE HUNDRED",
     "START vs STOP vs FINISH",
-    "FEAR vs PRIDE vs GRIT"
+    "FEAR vs PRIDE vs GRIT",
+    "COMFORT vs HUSTLE vs MASTERY"
   ],
   "recent_scenes": [
-    "breaking_bridge",
     "spike_pit",
     "wall_breaker",
     "burning_rope",
@@ -33,7 +33,8 @@
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
-    "rolling_boulder"
+    "rolling_boulder",
+    "breaking_bridge"
   ],
   "uploads": [
     {
@@ -291,6 +292,19 @@
       "youtube": {
         "video_id": "b65hxNVZLXo",
         "url": "https://www.youtube.com/shorts/b65hxNVZLXo"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T16:42:16.817659+00:00",
+      "topic": "COMFORT vs HUSTLE vs MASTERY",
+      "scene": "breaking_bridge",
+      "accent": "Cyan",
+      "youtube": {
+        "video_id": "KbtfdJmTjRQ",
+        "url": "https://www.youtube.com/shorts/KbtfdJmTjRQ"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
