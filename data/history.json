@@ -18,10 +18,10 @@
     "SHY vs BOLD vs FEARLESS",
     "STRESS vs BREATHE vs EXECUTE",
     "ZERO vs ONE vs ONE HUNDRED",
-    "START vs STOP vs FINISH"
+    "START vs STOP vs FINISH",
+    "FEAR vs PRIDE vs GRIT"
   ],
   "recent_scenes": [
-    "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
@@ -32,7 +32,8 @@
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
-    "falling_floor"
+    "falling_floor",
+    "rolling_boulder"
   ],
   "uploads": [
     {
@@ -277,6 +278,19 @@
       "youtube": {
         "video_id": "Qfuz0OkL91s",
         "url": "https://www.youtube.com/shorts/Qfuz0OkL91s"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:49:42.223950+00:00",
+      "topic": "FEAR vs PRIDE vs GRIT",
+      "scene": "rolling_boulder",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "b65hxNVZLXo",
+        "url": "https://www.youtube.com/shorts/b65hxNVZLXo"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
