@@ -16,10 +16,10 @@
     "BREAK vs BEND vs UNBREAKABLE",
     "QUIT vs TRY vs OBSESS",
     "SHY vs BOLD vs FEARLESS",
-    "STRESS vs BREATHE vs EXECUTE"
+    "STRESS vs BREATHE vs EXECUTE",
+    "ZERO vs ONE vs ONE HUNDRED"
   ],
   "recent_scenes": [
-    "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
@@ -30,7 +30,8 @@
     "moving_platforms",
     "rising_water",
     "steep_climb",
-    "moving_trains"
+    "moving_trains",
+    "collapsing_bridge"
   ],
   "uploads": [
     {
@@ -249,6 +250,19 @@
       "youtube": {
         "video_id": "cDczfo3QME4",
         "url": "https://www.youtube.com/shorts/cDczfo3QME4"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T04:54:43.484109+00:00",
+      "topic": "ZERO vs ONE vs ONE HUNDRED",
+      "scene": "collapsing_bridge",
+      "accent": "Cyan",
+      "youtube": {
+        "video_id": "cEO0VtAB1jk",
+        "url": "https://www.youtube.com/shorts/cEO0VtAB1jk"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
