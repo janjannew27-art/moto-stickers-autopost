@@ -24,10 +24,10 @@
     "RUSH vs PACE vs ENDURE",
     "EASY vs HARD vs RELENTLESS",
     "HYPE vs HABIT vs LEGACY",
-    "LATE vs READY vs EARLY"
+    "LATE vs READY vs EARLY",
+    "CHEAT vs SAVE vs INVEST"
   ],
   "recent_scenes": [
-    "moving_platforms",
     "rising_water",
     "steep_climb",
     "moving_trains",
@@ -38,7 +38,8 @@
     "spike_pit",
     "wall_breaker",
     "burning_rope",
-    "laser_gates"
+    "laser_gates",
+    "moving_platforms"
   ],
   "uploads": [
     {
@@ -361,6 +362,19 @@
       "youtube": {
         "video_id": "NX5SG01yO6I",
         "url": "https://www.youtube.com/shorts/NX5SG01yO6I"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T12:47:21.722684+00:00",
+      "topic": "CHEAT vs SAVE vs INVEST",
+      "scene": "moving_platforms",
+      "accent": "Cyan",
+      "youtube": {
+        "video_id": "fyO9xQq90Hg",
+        "url": "https://www.youtube.com/shorts/fyO9xQq90Hg"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
