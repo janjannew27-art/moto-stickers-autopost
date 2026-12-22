@@ -25,10 +25,10 @@
     "EASY vs HARD vs RELENTLESS",
     "HYPE vs HABIT vs LEGACY",
     "LATE vs READY vs EARLY",
-    "CHEAT vs SAVE vs INVEST"
+    "CHEAT vs SAVE vs INVEST",
+    "LAZY vs BUSY vs LOCKED-IN"
   ],
   "recent_scenes": [
-    "rising_water",
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
@@ -39,7 +39,8 @@
     "wall_breaker",
     "burning_rope",
     "laser_gates",
-    "moving_platforms"
+    "moving_platforms",
+    "rising_water"
   ],
   "uploads": [
     {
@@ -375,6 +376,19 @@
       "youtube": {
         "video_id": "fyO9xQq90Hg",
         "url": "https://www.youtube.com/shorts/fyO9xQq90Hg"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:43:37.242219+00:00",
+      "topic": "LAZY vs BUSY vs LOCKED-IN",
+      "scene": "rising_water",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "7phD2VwbKiQ",
+        "url": "https://www.youtube.com/shorts/7phD2VwbKiQ"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
