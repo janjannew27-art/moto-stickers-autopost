@@ -21,10 +21,10 @@
     "START vs STOP vs FINISH",
     "FEAR vs PRIDE vs GRIT",
     "COMFORT vs HUSTLE vs MASTERY",
-    "RUSH vs PACE vs ENDURE"
+    "RUSH vs PACE vs ENDURE",
+    "EASY vs HARD vs RELENTLESS"
   ],
   "recent_scenes": [
-    "wall_breaker",
     "burning_rope",
     "laser_gates",
     "moving_platforms",
@@ -35,7 +35,8 @@
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
-    "spike_pit"
+    "spike_pit",
+    "wall_breaker"
   ],
   "uploads": [
     {
@@ -319,6 +320,19 @@
       "youtube": {
         "video_id": "V2JCzXiiM-0",
         "url": "https://www.youtube.com/shorts/V2JCzXiiM-0"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T00:46:43.555927+00:00",
+      "topic": "EASY vs HARD vs RELENTLESS",
+      "scene": "wall_breaker",
+      "accent": "Orange",
+      "youtube": {
+        "video_id": "RdcUtD0qtGU",
+        "url": "https://www.youtube.com/shorts/RdcUtD0qtGU"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
