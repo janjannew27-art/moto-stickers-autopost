@@ -26,10 +26,10 @@
     "HYPE vs HABIT vs LEGACY",
     "LATE vs READY vs EARLY",
     "CHEAT vs SAVE vs INVEST",
-    "LAZY vs BUSY vs LOCKED-IN"
+    "LAZY vs BUSY vs LOCKED-IN",
+    "BLAME vs LEARN vs OWN IT"
   ],
   "recent_scenes": [
-    "steep_climb",
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
@@ -40,7 +40,8 @@
     "burning_rope",
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -389,6 +390,19 @@
       "youtube": {
         "video_id": "7phD2VwbKiQ",
         "url": "https://www.youtube.com/shorts/7phD2VwbKiQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T20:37:56.225089+00:00",
+      "topic": "BLAME vs LEARN vs OWN IT",
+      "scene": "steep_climb",
+      "accent": "Gold",
+      "youtube": {
+        "video_id": "cNMTi5mtxL8",
+        "url": "https://www.youtube.com/shorts/cNMTi5mtxL8"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
