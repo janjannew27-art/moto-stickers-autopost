@@ -23,10 +23,10 @@
     "COMFORT vs HUSTLE vs MASTERY",
     "RUSH vs PACE vs ENDURE",
     "EASY vs HARD vs RELENTLESS",
-    "HYPE vs HABIT vs LEGACY"
+    "HYPE vs HABIT vs LEGACY",
+    "LATE vs READY vs EARLY"
   ],
   "recent_scenes": [
-    "laser_gates",
     "moving_platforms",
     "rising_water",
     "steep_climb",
@@ -37,7 +37,8 @@
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
-    "burning_rope"
+    "burning_rope",
+    "laser_gates"
   ],
   "uploads": [
     {
@@ -347,6 +348,19 @@
       "youtube": {
         "video_id": "5gmF1APvTNA",
         "url": "https://www.youtube.com/shorts/5gmF1APvTNA"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T08:49:22.509793+00:00",
+      "topic": "LATE vs READY vs EARLY",
+      "scene": "laser_gates",
+      "accent": "Orange",
+      "youtube": {
+        "video_id": "NX5SG01yO6I",
+        "url": "https://www.youtube.com/shorts/NX5SG01yO6I"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
