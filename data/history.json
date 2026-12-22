@@ -22,10 +22,10 @@
     "FEAR vs PRIDE vs GRIT",
     "COMFORT vs HUSTLE vs MASTERY",
     "RUSH vs PACE vs ENDURE",
-    "EASY vs HARD vs RELENTLESS"
+    "EASY vs HARD vs RELENTLESS",
+    "HYPE vs HABIT vs LEGACY"
   ],
   "recent_scenes": [
-    "burning_rope",
     "laser_gates",
     "moving_platforms",
     "rising_water",
@@ -36,7 +36,8 @@
     "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
-    "wall_breaker"
+    "wall_breaker",
+    "burning_rope"
   ],
   "uploads": [
     {
@@ -333,6 +334,19 @@
       "youtube": {
         "video_id": "RdcUtD0qtGU",
         "url": "https://www.youtube.com/shorts/RdcUtD0qtGU"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T04:45:31.845481+00:00",
+      "topic": "HYPE vs HABIT vs LEGACY",
+      "scene": "burning_rope",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "5gmF1APvTNA",
+        "url": "https://www.youtube.com/shorts/5gmF1APvTNA"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
