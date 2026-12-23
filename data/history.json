@@ -31,10 +31,10 @@
     "FOLLOW vs LEAD vs UNSTOPPABLE",
     "EXCUSES vs EFFORT vs EXECUTION",
     "SCROLL vs STUDY vs SHIP",
-    "DRIFT vs AIM vs STRIKE"
+    "DRIFT vs AIM vs STRIKE",
+    "WAIT vs HOPE vs BUILD"
   ],
   "recent_scenes": [
-    "breaking_bridge",
     "spike_pit",
     "wall_breaker",
     "burning_rope",
@@ -45,7 +45,8 @@
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
-    "rolling_boulder"
+    "rolling_boulder",
+    "breaking_bridge"
   ],
   "uploads": [
     {
@@ -459,6 +460,19 @@
       "youtube": {
         "video_id": "O5XhCFL8_x0",
         "url": "https://www.youtube.com/shorts/O5XhCFL8_x0"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:42:38.000715+00:00",
+      "topic": "WAIT vs HOPE vs BUILD",
+      "scene": "breaking_bridge",
+      "accent": "Blue",
+      "youtube": {
+        "video_id": "7Tl0U_Wnymw",
+        "url": "https://www.youtube.com/shorts/7Tl0U_Wnymw"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
