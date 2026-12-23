@@ -32,10 +32,10 @@
     "EXCUSES vs EFFORT vs EXECUTION",
     "SCROLL vs STUDY vs SHIP",
     "DRIFT vs AIM vs STRIKE",
-    "WAIT vs HOPE vs BUILD"
+    "WAIT vs HOPE vs BUILD",
+    "SPEND vs BUDGET vs BUILD"
   ],
   "recent_scenes": [
-    "spike_pit",
     "wall_breaker",
     "burning_rope",
     "laser_gates",
@@ -46,7 +46,8 @@
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
-    "breaking_bridge"
+    "breaking_bridge",
+    "spike_pit"
   ],
   "uploads": [
     {
@@ -473,6 +474,19 @@
       "youtube": {
         "video_id": "7Tl0U_Wnymw",
         "url": "https://www.youtube.com/shorts/7Tl0U_Wnymw"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T20:33:43.113040+00:00",
+      "topic": "SPEND vs BUDGET vs BUILD",
+      "scene": "spike_pit",
+      "accent": "Gold",
+      "youtube": {
+        "video_id": "t853vpBwl6s",
+        "url": "https://www.youtube.com/shorts/t853vpBwl6s"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
