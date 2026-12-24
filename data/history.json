@@ -37,10 +37,10 @@
     "PANIC vs PAUSE vs PERSIST",
     "TALK vs SHOW vs DOMINATE",
     "QUIT vs ENDURE",
-    "STOP vs KEEP GOING"
+    "STOP vs KEEP GOING",
+    "CRAM vs PRACTICE"
   ],
   "recent_scenes": [
-    "breaking_bridge",
     "spike_pit",
     "wall_breaker",
     "burning_rope",
@@ -50,7 +50,8 @@
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
-    "falling_floor"
+    "falling_floor",
+    "rolling_boulder"
   ],
   "uploads": [
     {
@@ -622,33 +623,47 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:24:20.452263+00:00",
+      "format": "battle",
+      "topic": "CRAM vs PRACTICE",
+      "youtube": {
+        "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "classic",
     "hooded",
     "cape",
     "headband",
-    "visor"
+    "visor",
+    "crowned"
   ],
   "recent_themes": [
     "obsidian_dots",
     "indigo_grid",
     "dusk_speedlines",
     "steel_hex_mist",
-    "bronze_dots"
+    "bronze_dots",
+    "cobalt_stars"
   ],
   "recent_modes": [
     2,
     3,
     3,
     2,
-    3
+    3,
+    2
   ],
   "recent_trends": [
-    "self improvement tips"
+    "self improvement tips",
+    "study motivation compilation"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "look_up"
   ]
