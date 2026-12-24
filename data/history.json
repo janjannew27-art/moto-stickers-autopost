@@ -38,7 +38,6 @@
     "TALK vs SHOW vs DOMINATE"
   ],
   "recent_scenes": [
-    "laser_gates",
     "moving_platforms",
     "rising_water",
     "steep_climb",
@@ -49,7 +48,8 @@
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
-    "burning_rope"
+    "burning_rope",
+    "laser_gates"
   ],
   "uploads": [
     {
@@ -515,6 +515,19 @@
       "youtube": {
         "video_id": "Co37L43ZLtc",
         "url": "https://www.youtube.com/shorts/Co37L43ZLtc"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T08:51:06.058097+00:00",
+      "topic": "START vs STOP vs FINISH",
+      "scene": "laser_gates",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "cbAV_uuce40",
+        "url": "https://www.youtube.com/shorts/cbAV_uuce40"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
