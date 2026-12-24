@@ -136,9 +136,9 @@ def build_soundtrack(wav_path: str, scene_id: str, mode: int) -> None:
     tb = 0.0
     while tb < ACTION_DURATION:
         bn = bass_notes[bar % len(bass_notes)]
-        add_tone(tb, 1.9, bn * 0.5, None, amp=0.055, decay=1.2, harmonics=True)
-        add_tone(tb, 1.6, bn * 1.5, None, amp=0.025, decay=1.5)
-        add_tone(tb + 0.5, 1.1, bn * 2.0, None, amp=0.018, decay=2.0)
+        add_tone(tb, 1.9, bn * 0.5, None, amp=0.145, decay=0.85, harmonics=True)
+        add_tone(tb, 1.6, bn * 1.5, None, amp=0.075, decay=1.0)
+        add_tone(tb + 0.5, 1.1, bn * 2.0, None, amp=0.055, decay=1.3)
         tb += 2.0
         bar += 1
 
@@ -148,7 +148,7 @@ def build_soundtrack(wav_path: str, scene_id: str, mode: int) -> None:
     while t < ACTION_DURATION:
         progress = t / ACTION_DURATION
         base_f = 84.0 + progress * 52.0
-        add_tone(t, 0.05, base_f if step % 2 == 0 else base_f * 0.85, None, amp=0.045 + progress * 0.035, decay=32.0)
+        add_tone(t, 0.05, base_f if step % 2 == 0 else base_f * 0.85, None, amp=0.085 + progress * 0.055, decay=32.0)
         t += lerp(0.46, 0.22, progress)
         step += 1
 
@@ -169,9 +169,10 @@ def build_soundtrack(wav_path: str, scene_id: str, mode: int) -> None:
     add_tone(ACTION_DURATION, 1.2, 523.25, 392.0, amp=0.14, decay=2.2, harmonics=True)
     add_tone(ACTION_DURATION + 0.14, 1.4, 659.25, 523.25, amp=0.11, decay=1.9)
 
+    buf = np.tanh(buf * 1.45)
     peak = float(np.max(np.abs(buf)))
-    if peak > 0.86:
-        buf *= 0.82 / peak
+    if peak > 0.01:
+        buf *= 0.92 / peak
     pcm = (buf * 32767.0).astype(np.int16)
     with wave.open(wav_path, "wb") as wf:
         wf.setnchannels(1)
