@@ -39,7 +39,6 @@
     "QUIT vs ENDURE"
   ],
   "recent_scenes": [
-    "moving_trains",
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
@@ -49,7 +48,8 @@
     "burning_rope",
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -558,15 +558,31 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T14:51:01.689942+00:00",
+      "topic": "LUCK vs MONEY vs DISCIPLINE",
+      "scene": "steep_climb",
+      "accent": "Green",
+      "youtube": {
+        "video_id": "_D03c_7viLc",
+        "url": "https://www.youtube.com/shorts/_D03c_7viLc"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "classic"
+    "classic",
+    "hooded"
   ],
   "recent_themes": [
-    "obsidian_dots"
+    "obsidian_dots",
+    "indigo_grid"
   ],
   "recent_modes": [
-    2
+    2,
+    3
   ]
 }
