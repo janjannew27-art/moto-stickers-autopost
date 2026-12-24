@@ -34,10 +34,10 @@
     "DRIFT vs AIM vs STRIKE",
     "WAIT vs HOPE vs BUILD",
     "SPEND vs BUDGET vs BUILD",
-    "PANIC vs PAUSE vs PERSIST"
+    "PANIC vs PAUSE vs PERSIST",
+    "TALK vs SHOW vs DOMINATE"
   ],
   "recent_scenes": [
-    "burning_rope",
     "laser_gates",
     "moving_platforms",
     "rising_water",
@@ -48,7 +48,8 @@
     "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
-    "wall_breaker"
+    "wall_breaker",
+    "burning_rope"
   ],
   "uploads": [
     {
@@ -501,6 +502,19 @@
       "youtube": {
         "video_id": "H17jYLa_cxU",
         "url": "https://www.youtube.com/shorts/H17jYLa_cxU"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T04:48:11.838778+00:00",
+      "topic": "TALK vs SHOW vs DOMINATE",
+      "scene": "burning_rope",
+      "accent": "Green",
+      "youtube": {
+        "video_id": "Co37L43ZLtc",
+        "url": "https://www.youtube.com/shorts/Co37L43ZLtc"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
