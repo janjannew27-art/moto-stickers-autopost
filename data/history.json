@@ -38,7 +38,6 @@
     "TALK vs SHOW vs DOMINATE"
   ],
   "recent_scenes": [
-    "moving_platforms",
     "rising_water",
     "steep_climb",
     "moving_trains",
@@ -49,7 +48,8 @@
     "spike_pit",
     "wall_breaker",
     "burning_rope",
-    "laser_gates"
+    "laser_gates",
+    "moving_platforms"
   ],
   "uploads": [
     {
@@ -528,6 +528,19 @@
       "youtube": {
         "video_id": "cbAV_uuce40",
         "url": "https://www.youtube.com/shorts/cbAV_uuce40"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T12:47:16.901127+00:00",
+      "topic": "LUCK vs MONEY vs DISCIPLINE",
+      "scene": "moving_platforms",
+      "accent": "Purple",
+      "youtube": {
+        "video_id": "XKRMPbYDbag",
+        "url": "https://www.youtube.com/shorts/XKRMPbYDbag"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
