@@ -36,10 +36,10 @@
     "SPEND vs BUDGET vs BUILD",
     "PANIC vs PAUSE vs PERSIST",
     "TALK vs SHOW vs DOMINATE",
-    "QUIT vs ENDURE"
+    "QUIT vs ENDURE",
+    "STOP vs KEEP GOING"
   ],
   "recent_scenes": [
-    "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
@@ -49,7 +49,8 @@
     "moving_platforms",
     "rising_water",
     "steep_climb",
-    "moving_trains"
+    "moving_trains",
+    "collapsing_bridge"
   ],
   "uploads": [
     {
@@ -584,21 +585,37 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T15:08:07.582331+00:00",
+      "topic": "STOP vs KEEP GOING",
+      "scene": "collapsing_bridge",
+      "accent": "Cyan",
+      "youtube": {
+        "video_id": "xFrX7_UJ8ww",
+        "url": "https://www.youtube.com/shorts/xFrX7_UJ8ww"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
     "classic",
     "hooded",
-    "cape"
+    "cape",
+    "headband"
   ],
   "recent_themes": [
     "obsidian_dots",
     "indigo_grid",
-    "dusk_speedlines"
+    "dusk_speedlines",
+    "steel_hex_mist"
   ],
   "recent_modes": [
     2,
     3,
-    3
+    3,
+    2
   ]
 }
