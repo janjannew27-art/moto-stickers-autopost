@@ -33,10 +33,10 @@
     "SCROLL vs STUDY vs SHIP",
     "DRIFT vs AIM vs STRIKE",
     "WAIT vs HOPE vs BUILD",
-    "SPEND vs BUDGET vs BUILD"
+    "SPEND vs BUDGET vs BUILD",
+    "PANIC vs PAUSE vs PERSIST"
   ],
   "recent_scenes": [
-    "wall_breaker",
     "burning_rope",
     "laser_gates",
     "moving_platforms",
@@ -47,7 +47,8 @@
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
-    "spike_pit"
+    "spike_pit",
+    "wall_breaker"
   ],
   "uploads": [
     {
@@ -487,6 +488,19 @@
       "youtube": {
         "video_id": "t853vpBwl6s",
         "url": "https://www.youtube.com/shorts/t853vpBwl6s"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T00:45:24.618119+00:00",
+      "topic": "PANIC vs PAUSE vs PERSIST",
+      "scene": "wall_breaker",
+      "accent": "Blue",
+      "youtube": {
+        "video_id": "H17jYLa_cxU",
+        "url": "https://www.youtube.com/shorts/H17jYLa_cxU"
       },
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
