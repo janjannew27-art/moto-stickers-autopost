@@ -236,6 +236,44 @@ FALLBACK_DUELS = [
     ("ZERO", "ONE", "Day one separates dreamers from doers."),
 ]
 
+
+REAL_LIFE_LESSONS = {
+    "DOUBT vs PLAN vs ACTION": ("Real life: Applying today beats fixing your resume for 6 months.", "Action kills fear."),
+    "LUCK vs MONEY vs DISCIPLINE": ("Real life: Shortcuts fade fast. Daily habits never break.", "Discipline outlasts luck."),
+    "FEAR vs PRIDE vs GRIT": ("Real life: Showing off fades when hard days actually hit.", "Stay humble. Stay steady."),
+    "LAZY vs BUSY vs LOCKED-IN": ("Real life: Checking 50 messages isn't doing 1 real task.", "Focus beats busyness."),
+    "EXCUSES vs EFFORT vs EXECUTION": ("Real life: Starting at 70% beats waiting forever for 100%.", "Done beats perfect."),
+    "QUIT vs TRY vs OBSESS": ("Real life: Most people stop 2 weeks before results show up.", "Time rewards persistence."),
+    "COMFORT vs HUSTLE vs MASTERY": ("Real life: Easy nights today create stressful years later.", "Mastery buys freedom."),
+    "WAIT vs HOPE vs BUILD": ("Real life: Waiting for the perfect year wastes this year.", "Build while you learn."),
+    "FOLLOW vs LEAD vs UNSTOPPABLE": ("Real life: Copycats chase trends. Builders set the pace.", "Create your own lane."),
+    "MONEY vs HARD WORK": ("Real life: A head start runs out without daily effort.", "Skills never expire."),
+    "TALENT vs DISCIPLINE": ("Real life: 20 minutes daily beats cramming the night before.", "Consistency compounds."),
+    "TALK vs ACTION": ("Real life: Telling everyone your goal isn't achieving it.", "Let results speak."),
+    "LUCK vs CONSISTENCY": ("Real life: One viral post fades. Showing up builds a career.", "Show up every day."),
+    "FEAR vs COURAGE": ("Real life: Confidence arrives after the scary first step.", "Move while scared."),
+    "COMFORT vs GROWTH": ("Real life: Every upgrade starts feeling slightly uncomfortable.", "Discomfort is growth."),
+    "EXCUSES vs RESULTS": ("Real life: Nobody sees your excuses—only what you finished.", "Own the outcome."),
+    "LAZY vs LOCKED-IN": ("Real life: 1 focused hour beats 4 distracted hours scrolling.", "Guard your attention."),
+    "DOUBT vs BELIEF": ("Real life: Doubting yourself stops you before the world can.", "Back yourself first."),
+    "SCROLL vs BUILD": ("Real life: 1 hour creating beats 3 hours watching others win.", "Create before consuming."),
+    "NOISE vs FOCUS": ("Real life: Closing extra tabs doubles how fast you finish.", "One goal at a time."),
+    "STOP vs KEEP GOING": ("Real life: Bad days only lose when you quit permanently.", "Never miss twice."),
+    "SLEEP vs GRIND": ("Real life: Winning the first hour wins the rest of the day.", "Control your morning."),
+    "BLAME vs OWNERSHIP": ("Real life: Blaming others keeps you stuck. Owning it gives control.", "Take full ownership."),
+    "ZERO vs ONE": ("Real life: One small rep today beats zero perfect plans.", "Start small. Start now."),
+}
+
+def get_lesson(topic_key: str, hook: str, mode: int, words):
+    if topic_key in REAL_LIFE_LESSONS:
+        return REAL_LIFE_LESSONS[topic_key]
+    w_first, w_last = words[0].title(), words[-1].title()
+    return (
+        f"Real life: In work & life, {w_last} beats {w_first} over 365 days.",
+        hook if len(hook) <= 44 else f"{w_last} wins long term.",
+    )
+
+
 def load_history(path: str) -> Dict[str, Any]:
     if os.path.exists(path):
         with open(path, "r", encoding="utf-8") as f:
@@ -314,6 +352,8 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
                 f"  The last word (#{mode}) is the winning extreme mindset.\n"
                 "- hook: 1 short emotional sentence (max 12 words).\n"
                 "- thoughts: object with keys day1, day30, day100, day365 (each max 4 words).\n"
+                "- real_life: 1 relatable real-life comparison starting with 'Real life:' (max 11 words).\n"
+                "- lesson: 1 crisp takeaway lesson (max 5 words).\n"
                 "- seo_title: viral YouTube Shorts title under 75 chars, include 'vs' and '#Shorts'.\n"
                 "- seo_description: engaging 3-4 line description ending with a comment question + 5 hashtags.\n"
                 "- seo_tags: array of 12-15 high-volume YouTube search tags (strings).\n"
@@ -343,6 +383,8 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
                     "seo_title": str(ai["seo_title"]).strip()[:95],
                     "seo_description": str(ai["seo_description"]).strip(),
                     "seo_tags": [str(t).strip() for t in ai.get("seo_tags", [])][:18],
+                    "real_life": str(ai.get("real_life", f"Real life: {words[-1].title()} wins over 365 days."))[:66],
+                    "lesson": str(ai.get("lesson", "Consistency beats shortcuts."))[:42],
                     "source": "gemini",
                 }
                 return plan
@@ -375,10 +417,12 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
     if len(seo_title) > 95:
         seo_title = f"{pretty} | 365 Days #Shorts"
 
+    real_life_txt, lesson_txt = get_lesson(topic_key, hook, mode, words)
     seo_description = (
         f"{pretty} — facing {scene['short_desc']} over 365 days.\n\n"
-        f"{hook}\n\n"
-        f"Which one are you: {q_choices}? Comment below!\n\n"
+        f"{real_life_txt}\n"
+        f"Lesson: {lesson_txt}\n\n"
+        f"Which one are you: {q_choices}? Comment below & SUBSCRIBE for more!\n\n"
         "#Shorts #Mindset #Discipline #Stickman #Motivation #SelfImprovement #MotoStickers"
     )
     seo_tags = [
@@ -414,6 +458,8 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
             "day100": random.choice(THOUGHT_BANKS["day100"]),
             "day365": random.choice(THOUGHT_BANKS["day365"]),
         },
+        "real_life": real_life_txt,
+        "lesson": lesson_txt,
         "seo_title": seo_title,
         "seo_description": seo_description,
         "seo_tags": seo_tags,
