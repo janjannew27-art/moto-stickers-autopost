@@ -657,6 +657,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T20:34:17.310492+00:00",
+      "format": "story",
+      "topic": "story:wake_up_early",
+      "youtube": {
+        "video_id": "U6FAsq5hIJw",
+        "url": "https://www.youtube.com/shorts/U6FAsq5hIJw"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -688,9 +700,10 @@
     "study motivation compilation",
     "rich vs poor vs giga rich"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
     "look_up",
-    "escape_the_noise"
+    "escape_the_noise",
+    "wake_up_early"
   ]
 }
