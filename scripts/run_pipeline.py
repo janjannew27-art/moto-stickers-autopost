@@ -48,6 +48,8 @@ def main():
 
     print(f"[pipeline] Topic : {plan['topic_key']} ({plan['source']})")
     print(f"[pipeline] Scene : {plan['scene']} | Accent: {plan['accent_name']} | Char: {plan.get('character_style')} | Theme: {(plan.get('theme') or {}).get('id')}")
+    if plan.get("trending_topic"):
+        print(f"[pipeline] Trend : {plan['trending_topic']}")
     print(f"[pipeline] Title : {plan['seo_title']}")
 
     # 2. Render video
@@ -111,6 +113,9 @@ def main():
         history["recent_themes"] = history["recent_themes"][-40:]
         history.setdefault("recent_modes", []).append(plan.get("mode", len(plan["words"])))
         history["recent_modes"] = history["recent_modes"][-6:]
+        if plan.get("trending_topic"):
+            history.setdefault("recent_trends", []).append(plan["trending_topic"])
+            history["recent_trends"] = history["recent_trends"][-40:]
         history["uploads"].append({
             "timestamp_utc": result["timestamp_utc"],
             "topic": plan["topic_key"],
