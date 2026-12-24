@@ -98,12 +98,13 @@ def continuous_day(t: float) -> int:
 # AUDIO SYNTHESIS (continuous rising tempo + eliminations + victory fanfare)
 # ---------------------------------------------------------------------------
 def build_soundtrack(wav_path: str, scene_id: str, mode: int) -> None:
+    """Rich layered retention soundtrack: synth bass groove, rising pulse, whooshes, arpeggio."""
     os.makedirs(os.path.dirname(wav_path), exist_ok=True)
     n = int(TOTAL_DURATION * SAMPLE_RATE)
     buf = np.zeros(n, dtype=np.float32)
     rng = np.random.default_rng(abs(hash(scene_id)) % (2**31))
 
-    def add_tone(t0, dur, freq0, freq1=None, amp=0.18, decay=4.0):
+    def add_tone(t0, dur, freq0, freq1=None, amp=0.16, decay=4.0, harmonics=False):
         i0 = max(0, int(t0 * SAMPLE_RATE))
         i1 = min(n, i0 + int(dur * SAMPLE_RATE))
         if i1 <= i0:
@@ -114,39 +115,62 @@ def build_soundtrack(wav_path: str, scene_id: str, mode: int) -> None:
         else:
             freqs = np.linspace(freq0, freq1, i1 - i0, dtype=np.float32)
             phase = 2.0 * math.pi * np.cumsum(freqs) / SAMPLE_RATE
-        env = np.exp(-decay * ts) * np.minimum(1.0, ts / 0.008)
-        buf[i0:i1] += amp * np.sin(phase) * env
+        sig = np.sin(phase)
+        if harmonics:
+            sig = 0.72 * sig + 0.20 * np.sin(2.0 * phase) + 0.08 * np.sin(3.0 * phase)
+        env = np.exp(-decay * ts) * np.minimum(1.0, ts / 0.012)
+        buf[i0:i1] += amp * sig * env
 
-    def add_noise(t0, dur, amp=0.14, decay=7.5):
+    def add_noise(t0, dur, amp=0.12, decay=6.5, rise=False):
         i0 = max(0, int(t0 * SAMPLE_RATE))
         i1 = min(n, i0 + int(dur * SAMPLE_RATE))
         if i1 <= i0:
             return
         ts = np.arange(i1 - i0, dtype=np.float32) / SAMPLE_RATE
-        env = np.exp(-decay * ts)
+        env = (ts / max(dur, 1e-4)) ** 1.8 if rise else np.exp(-decay * ts)
         buf[i0:i1] += amp * rng.standard_normal(i1 - i0).astype(np.float32) * env
 
+    # Subtle rhythmic bass & chord pad progression (keeps viewers engaged nonstop)
+    bass_notes = [110.0, 98.0, 87.31, 130.81]  # A2 -> G2 -> F2 -> C3
+    bar = 0
+    tb = 0.0
+    while tb < ACTION_DURATION:
+        bn = bass_notes[bar % len(bass_notes)]
+        add_tone(tb, 1.9, bn * 0.5, None, amp=0.055, decay=1.2, harmonics=True)
+        add_tone(tb, 1.6, bn * 1.5, None, amp=0.025, decay=1.5)
+        add_tone(tb + 0.5, 1.1, bn * 2.0, None, amp=0.018, decay=2.0)
+        tb += 2.0
+        bar += 1
+
+    # Accelerating tempo ticks driving tension Day 1 -> 365
     t = 0.0
     step = 0
     while t < ACTION_DURATION:
         progress = t / ACTION_DURATION
-        base_f = 78.0 + progress * 48.0
-        add_tone(t, 0.055, base_f if step % 2 == 0 else base_f * 0.82, None, amp=0.05 + progress * 0.04, decay=34.0)
-        t += lerp(0.50, 0.23, progress)
+        base_f = 84.0 + progress * 52.0
+        add_tone(t, 0.05, base_f if step % 2 == 0 else base_f * 0.85, None, amp=0.045 + progress * 0.035, decay=32.0)
+        t += lerp(0.46, 0.22, progress)
         step += 1
 
+    # Anticipation whoosh + punchy elimination hits
     fail_times = [CHAR1_FAIL_T2] if mode == 2 else [CHAR1_FAIL_T3, CHAR2_FAIL_T3]
     for ft in fail_times:
-        add_tone(ft, 0.68, 320, 66, amp=0.23, decay=3.1)
-        add_noise(ft, 0.38, amp=0.17, decay=5.5)
+        add_noise(max(0.0, ft - 0.55), 0.55, amp=0.10, rise=True)
+        add_tone(ft, 0.72, 310, 58, amp=0.22, decay=3.0, harmonics=True)
+        add_noise(ft, 0.34, amp=0.16, decay=6.0)
 
-    for freq in (261.63, 329.63, 392.0, 523.25):
-        add_tone(WINNER_FINISH_T, 1.9, freq, freq * 1.003, amp=0.11, decay=1.4)
-    add_noise(WINNER_FINISH_T, 0.28, amp=0.10, decay=7.0)
-    add_tone(ACTION_DURATION, 1.3, 523.25, 261.63, amp=0.16, decay=2.0)
+    # Bright ascending victory arpeggio + warm chord shimmer
+    arp = [261.63, 329.63, 392.00, 523.25, 659.25, 783.99]
+    for idx, freq in enumerate(arp):
+        add_tone(WINNER_FINISH_T + idx * 0.08, 1.4, freq, freq * 1.002, amp=0.095, decay=1.8, harmonics=True)
+    add_noise(WINNER_FINISH_T, 0.35, amp=0.09, decay=6.0)
+
+    # Final CTA chime
+    add_tone(ACTION_DURATION, 1.2, 523.25, 392.0, amp=0.14, decay=2.2, harmonics=True)
+    add_tone(ACTION_DURATION + 0.14, 1.4, 659.25, 523.25, amp=0.11, decay=1.9)
 
     peak = float(np.max(np.abs(buf)))
-    if peak > 0.85:
+    if peak > 0.86:
         buf *= 0.82 / peak
     pcm = (buf * 32767.0).astype(np.int16)
     with wave.open(wav_path, "wb") as wf:
@@ -225,18 +249,20 @@ def draw_themed_background(draw, theme, t, accent_rgb):
             draw.line([(0, gy), (DESIGN_W, gy)], fill=grid_col, width=1)
 
 
-def draw_particles(draw, cx, cy, t, t_event, color_rgb, count=16, spread=130.0):
+def draw_particles(draw, cx, cy, t, t_event, color_rgb, count=16, spread=130.0, multicolor=False):
     dt = t - t_event
-    if dt < 0.0 or dt > 1.25:
+    if dt < 0.0 or dt > 1.45:
         return
-    fade = 1.0 - (dt / 1.25)
-    r = max(2, int(6 * fade))
+    fade = 1.0 - (dt / 1.45)
+    r = max(2, int(7 * fade))
+    palette = [color_rgb, (255, 224, 68), (56, 228, 255), (255, 118, 212), WHITE]
     for i in range(count):
         ang = (i / count) * 2.0 * math.pi + 0.35
-        spd = spread * (0.55 + (i % 4) * 0.24)
+        spd = spread * (0.55 + (i % 4) * 0.25)
         px = cx + math.cos(ang) * spd * dt
-        py = cy + math.sin(ang) * spd * dt + 140.0 * dt * dt
-        draw.ellipse([px - r, py - r, px + r, py + r], fill=color_rgb)
+        py = cy + math.sin(ang) * spd * dt + 135.0 * dt * dt
+        col = palette[i % len(palette)] if multicolor else color_rgb
+        draw.ellipse([px - r, py - r, px + r, py + r], fill=col)
 
 
 # ---------------------------------------------------------------------------
@@ -300,11 +326,20 @@ def draw_stickman(draw, x, y, phase=0.0, scale=1.0, state="run",
         ]
         draw.polygon(cape_pts, fill=trim)
 
-    draw.line([hip, l_foot], fill=color, width=lw)
-    draw.line([hip, r_foot], fill=color, width=lw)
+    def _draw_joint_limb(p0, p1, bend_x):
+        mx = (p0[0] + p1[0]) * 0.5 + bend_x * scale
+        my = (p0[1] + p1[1]) * 0.5 - 3.0 * scale
+        draw.line([p0, (mx, my)], fill=color, width=lw)
+        draw.line([(mx, my), p1], fill=color, width=lw)
+        jr = lw * 0.48
+        draw.ellipse([mx - jr, my - jr, mx + jr, my + jr], fill=color)
+
+    bend_dir = 7.0 if state == "run" else 3.0
+    _draw_joint_limb(hip, l_foot, bend_dir)
+    _draw_joint_limb(hip, r_foot, bend_dir)
     draw.line([hip, sh], fill=color, width=lw)
-    draw.line([sh, l_hand], fill=color, width=lw)
-    draw.line([sh, r_hand], fill=color, width=lw)
+    _draw_joint_limb(sh, l_hand, -bend_dir * 0.7)
+    _draw_joint_limb(sh, r_hand, -bend_dir * 0.7)
     draw.ellipse([hx - hr, head_y - hr, hx + hr, head_y + hr], fill=color)
 
     if style == "headband":
@@ -557,7 +592,7 @@ def draw_scene_lane(img, draw, lane_idx, mode, y, scene_id, t, day_num,
         fx = 520 if mode == 2 else (390 if lane_idx == 0 else 600)
         draw_particles(draw, fx, y - 35, t, fail_t, (255, 165, 58), count=16, spread=130.0)
     else:
-        draw_particles(draw, 995, y - 90, t, WINNER_FINISH_T, accent_rgb, count=26, spread=175.0)
+        draw_particles(draw, 995, y - 90, t, WINNER_FINISH_T, accent_rgb, count=30, spread=185.0, multicolor=True)
 
     # Lane label + live progress badge
     font_lbl = ImageFont.truetype(FONT_BOLD, 40 if mode == 2 else 34)
@@ -650,6 +685,9 @@ def render_frame(t, plan, out_w, out_h):
     img = Image.new("RGBA", (DESIGN_W, DESIGN_H), tuple(theme["bg"]) + (255,))
     draw = ImageDraw.Draw(img)
     draw_themed_background(draw, theme, t, accent_rgb)
+    # Soft colorful atmospheric horizon glow for richer depth
+    draw_glow_disc(img, DESIGN_W // 2, 160, 320, accent_rgb, 0.14)
+    draw_glow_disc(img, DESIGN_W // 2, DESIGN_H - 120, 260, accent_rgb, 0.10)
 
     font_sub = ImageFont.truetype(FONT_BOLD, 32)
     font_hud = ImageFont.truetype(FONT_DISPLAY, 86)
@@ -675,7 +713,24 @@ def render_frame(t, plan, out_w, out_h):
 
         pill_str = "   •   ".join(words)
         bp = draw.textbbox((0, 0), pill_str, font=font_sub)
-        draw.text(((DESIGN_W - (bp[2] - bp[0])) // 2, 1110), pill_str, font=font_sub, fill=LIGHT_GRAY)
+        draw.text(((DESIGN_W - (bp[2] - bp[0])) // 2, 1100), pill_str, font=font_sub, fill=LIGHT_GRAY)
+
+        lesson = plan.get("lesson", "")
+        if lesson:
+            f_les = ImageFont.truetype(FONT_BOLD, 30)
+            bl = draw.textbbox((0, 0), lesson, font=f_les)
+            draw.text(((DESIGN_W - (bl[2] - bl[0])) // 2, 1175), lesson, font=f_les, fill=accent_rgb)
+
+        # Crisp SUBSCRIBE FOR MORE pill button
+        sub_txt = "SUBSCRIBE FOR MORE"
+        f_sub_btn = ImageFont.truetype(FONT_DISPLAY, 46)
+        bs = draw.textbbox((0, 0), sub_txt, font=f_sub_btn)
+        sw_btn = bs[2] - bs[0]
+        bx0 = (DESIGN_W - sw_btn) // 2 - 48
+        bx1 = (DESIGN_W + sw_btn) // 2 + 48
+        by0, by1 = 1280, 1368
+        draw.rounded_rectangle([bx0, by0, bx1, by1], radius=44, fill=accent_rgb)
+        draw.text(((DESIGN_W - sw_btn) // 2, by0 + 18), sub_txt, font=f_sub_btn, fill=(10, 12, 16))
     else:
         day_num = continuous_day(t)
         day_lbl = f"DAY {day_num}"
@@ -694,19 +749,19 @@ def render_frame(t, plan, out_w, out_h):
         bh = draw.textbbox((0, 0), header, font=fh)
         draw.text(((DESIGN_W - (bh[2] - bh[0])) // 2, 198), header, font=fh, fill=WHITE)
 
+        real_life = plan.get("real_life", "")
         if t < 3.2:
             thought = "WHO SURVIVES ALL 365 DAYS?"
-        elif day_num < 120:
+        elif day_num < 140:
             thought = thoughts.get("day1", "Start moving.")
-        elif day_num < 220:
-            thought = thoughts.get("day30", "Stay consistent.")
-        elif day_num < 310:
-            thought = thoughts.get("day100", "Almost there.")
+        elif day_num < 285 and real_life:
+            thought = real_life
         else:
-            thought = thoughts.get("day365", "KEEP MOVING.")
+            thought = plan.get("lesson", thoughts.get("day365", "KEEP MOVING."))
 
-        bt = draw.textbbox((0, 0), thought, font=font_sub)
-        draw.text(((DESIGN_W - (bt[2] - bt[0])) // 2, 282), thought, font=font_sub, fill=LIGHT_GRAY)
+        f_thought = ImageFont.truetype(FONT_BOLD, 26 if len(thought) > 36 else 32)
+        bt = draw.textbbox((0, 0), thought, font=f_thought)
+        draw.text(((DESIGN_W - (bt[2] - bt[0])) // 2, 284), thought, font=f_thought, fill=LIGHT_GRAY)
         draw.line([(60, 354), (DESIGN_W - 60, 354)], fill=tuple(theme["grid"]), width=3)
 
         # Impact callout banner right on eliminations & finish
