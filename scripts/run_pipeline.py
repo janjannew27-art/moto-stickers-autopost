@@ -47,7 +47,7 @@ def main():
         json.dump(plan, f, indent=2)
 
     print(f"[pipeline] Topic : {plan['topic_key']} ({plan['source']})")
-    print(f"[pipeline] Scene : {plan['scene']} | Accent: {plan['accent_name']}")
+    print(f"[pipeline] Scene : {plan['scene']} | Accent: {plan['accent_name']} | Char: {plan.get('character_style')} | Theme: {(plan.get('theme') or {}).get('id')}")
     print(f"[pipeline] Title : {plan['seo_title']}")
 
     # 2. Render video
@@ -104,7 +104,13 @@ def main():
         if plan["topic_key"] not in history["used_topics"]:
             history["used_topics"].append(plan["topic_key"])
         history["recent_scenes"].append(plan["scene"])
-        history["recent_scenes"] = history["recent_scenes"][-12:]
+        history["recent_scenes"] = history["recent_scenes"][-11:]
+        history.setdefault("recent_characters", []).append(plan.get("character_style", "classic"))
+        history["recent_characters"] = history["recent_characters"][-5:]
+        history.setdefault("recent_themes", []).append((plan.get("theme") or {}).get("id", "obsidian_night"))
+        history["recent_themes"] = history["recent_themes"][-40:]
+        history.setdefault("recent_modes", []).append(plan.get("mode", len(plan["words"])))
+        history["recent_modes"] = history["recent_modes"][-6:]
         history["uploads"].append({
             "timestamp_utc": result["timestamp_utc"],
             "topic": plan["topic_key"],
