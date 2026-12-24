@@ -611,6 +611,17 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:19:52.143485+00:00",
+      "format": "story",
+      "topic": "story:look_up",
+      "youtube": {
+        "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -636,5 +647,9 @@
   ],
   "recent_trends": [
     "self improvement tips"
+  ],
+  "last_format": "story",
+  "recent_stories": [
+    "look_up"
   ]
 }
