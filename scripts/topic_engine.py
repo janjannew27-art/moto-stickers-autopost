@@ -332,6 +332,15 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
     color = pick_color()
     char_style = pick_rotating(CHARACTER_STYLES, history.get("recent_characters", [])[-5:])
     theme = pick_rotating(VISUAL_THEMES, history.get("recent_themes", [])[-40:])
+    # Fetch live YouTube / Google trending topic (free, zero extra API keys!)
+    trending_topic = None
+    if os.environ.get("USE_TRENDS", "true").lower() == "true":
+        try:
+            from trend_finder import get_trending_topic, map_trend_to_battle
+            trending_topic = get_trending_topic(history.get("recent_trends", []))
+        except Exception as e:
+            print(f"[topic_engine] Trend lookup skipped: {e}")
+
     # Alternate between 2-way and 3-way battles so videos always feel fresh
     recent_modes = history.get("recent_modes", [])
     if len(recent_modes) >= 2 and recent_modes[-1] == recent_modes[-2]:
@@ -343,9 +352,14 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
     if api_key:
         try:
             recent_str = ", ".join(used_topics[-25:]) or "none"
+            trend_line = (
+                f"INSPIRE THIS VIDEO FROM THIS LIVE TRENDING YOUTUBE TOPIC: '{trending_topic}'. Connect the mindset battle directly to what viewers are searching for right now!\n"
+                if trending_topic else ""
+            )
             prompt = (
                 f"Generate ONE viral stickman YouTube Short concept in the {'X vs Y' if mode == 2 else 'X vs Y vs Z'} format.\n"
                 f"Avoid these already used topics: {recent_str}\n"
+                f"{trend_line}"
                 f"The visual scene is: {scene['title_hook']} ({scene['short_desc']}).\n"
                 "Rules:\n"
                 f"- words: array of {mode} punchy UPPERCASE mindset words/short phrases (max 11 chars each).\n"
@@ -385,14 +399,30 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
                     "seo_tags": [str(t).strip() for t in ai.get("seo_tags", [])][:18],
                     "real_life": str(ai.get("real_life", f"Real life: {words[-1].title()} wins over 365 days."))[:66],
                     "lesson": str(ai.get("lesson", "Consistency beats shortcuts."))[:42],
-                    "source": "gemini",
+                    "trending_topic": trending_topic,
+                    "source": "gemini_trending" if trending_topic else "gemini",
                 }
                 return plan
         except (urllib.error.URLError, KeyError, ValueError, json.JSONDecodeError) as e:
             print(f"[topic_engine] Gemini fallback triggered: {e}")
 
-    # Deterministic fallback bank (no API key required)
-    if mode == 2:
+    # Deterministic fallback bank (uses live trend mapping if available!)
+    trend_mapped = None
+    if trending_topic:
+        try:
+            from trend_finder import map_trend_to_battle
+            trend_mapped = map_trend_to_battle(trending_topic, mode)
+        except Exception:
+            trend_mapped = None
+
+    if trend_mapped:
+        words, real_life_override, lesson_override = trend_mapped
+        topic_key = " vs ".join(words)
+        pretty = " vs ".join(w.title() for w in words)
+        q_choices = f"{words[0]} or {words[1]}" if mode == 2 else f"{words[0]}, {words[1]}, or {words[2]}"
+        winner_word = words[-1]
+        hook = lesson_override
+    elif mode == 2:
         available = [t for t in FALLBACK_DUELS if f"{t[0]} vs {t[1]}" not in used_topics]
         if not available:
             available = FALLBACK_DUELS
@@ -413,11 +443,16 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
         q_choices = f"{w1}, {w2}, or {w3}"
         winner_word = w3
 
-    seo_title = f"{pretty}: {scene['title_hook']} #Shorts"
+    if trending_topic:
+        seo_title = f"{pretty} ({trending_topic[:28]}) #Shorts"
+    else:
+        seo_title = f"{pretty}: {scene['title_hook']} #Shorts"
     if len(seo_title) > 95:
         seo_title = f"{pretty} | 365 Days #Shorts"
 
     real_life_txt, lesson_txt = get_lesson(topic_key, hook, mode, words)
+    if trend_mapped:
+        real_life_txt, lesson_txt = trend_mapped[1], trend_mapped[2]
     seo_description = (
         f"{pretty} — facing {scene['short_desc']} over 365 days.\n\n"
         f"{real_life_txt}\n"
@@ -439,7 +474,7 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
         "consistency",
         "daily habits",
         "moto stickers",
-    ]
+    ] + ([trending_topic.lower()[:35]] if trending_topic else [])
 
     return {
         "topic_key": topic_key,
@@ -463,5 +498,6 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
         "seo_title": seo_title,
         "seo_description": seo_description,
         "seo_tags": seo_tags,
-        "source": "builtin",
+        "trending_topic": trending_topic,
+        "source": "builtin_trending" if trending_topic else "builtin",
     }
