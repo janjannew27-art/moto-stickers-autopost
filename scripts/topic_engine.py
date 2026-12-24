@@ -156,6 +156,86 @@ THOUGHT_BANKS = {
 }
 
 
+
+CHARACTER_STYLES = [
+    "classic",
+    "headband",
+    "cape",
+    "visor",
+    "crowned",
+    "hooded",
+]
+
+_THEME_PALETTES = [
+    ("obsidian",  [7, 8, 11],   [22, 26, 36],  [24, 26, 32], [74, 78, 90]),
+    ("midnight",  [9, 14, 22],  [22, 36, 54],  [19, 28, 40], [68, 96, 128]),
+    ("dusk",      [16, 11, 15], [38, 26, 34],  [28, 22, 28], [98, 76, 90]),
+    ("emerald",   [6, 16, 14],  [18, 42, 36],  [14, 28, 24], [58, 112, 96]),
+    ("indigo",    [11, 8, 22],  [32, 24, 58],  [22, 18, 38], [92, 78, 142]),
+    ("steel",     [13, 16, 21], [30, 38, 48],  [24, 29, 36], [88, 102, 118]),
+    ("cobalt",    [7, 13, 26],  [20, 36, 68],  [16, 24, 46], [64, 104, 168]),
+    ("teal",      [6, 18, 20],  [18, 48, 52],  [14, 30, 34], [58, 124, 132]),
+    ("bronze",    [17, 13, 9],  [44, 34, 22],  [30, 24, 18], [116, 94, 64]),
+    ("plum",      [18, 9, 20],  [46, 24, 52],  [30, 18, 34], [118, 72, 128]),
+    ("slate",     [11, 13, 15], [28, 33, 39],  [22, 26, 30], [82, 92, 104]),
+    ("pine",      [8, 15, 11],  [22, 40, 28],  [16, 26, 20], [64, 108, 78]),
+]
+
+_THEME_PATTERNS = [
+    "grid",
+    "dots",
+    "stars",
+    "speedlines",
+    "scanlines",
+    "chevrons",
+    "hex_mist",
+    "radar",
+    "pillars",
+    "horizon",
+]
+
+# 12 palettes x 10 distinct patterns = 120 unique background themes
+VISUAL_THEMES = [
+    {
+        "id": f"{pname}_{pat}",
+        "pattern": pat,
+        "bg": bg,
+        "grid": gr,
+        "ledge": ld,
+        "top": tp,
+    }
+    for pname, bg, gr, ld, tp in _THEME_PALETTES
+    for pat in _THEME_PATTERNS
+]
+
+# 24 built-in 2-person "X vs Y" duels (2nd word = winning mindset)
+FALLBACK_DUELS = [
+    ("MONEY", "HARD WORK", "Shortcuts fade. Hard work stays."),
+    ("TALENT", "DISCIPLINE", "Talent starts fast. Discipline finishes."),
+    ("TALK", "ACTION", "Silence and action beat loud promises."),
+    ("LUCK", "CONSISTENCY", "Luck visits once. Consistency stays every day."),
+    ("FEAR", "COURAGE", "Feel the fear and move forward anyway."),
+    ("COMFORT", "GROWTH", "Everything you want lives outside comfort."),
+    ("EXCUSES", "RESULTS", "You can make excuses or you can make progress."),
+    ("LAZY", "LOCKED-IN", "One focused hour beats a wasted week."),
+    ("DOUBT", "BELIEF", "Self-belief keeps walking when the path fades."),
+    ("WISH", "WORK", "Wishing costs nothing and pays nothing."),
+    ("QUIT", "ENDURE", "Most losses happen one step before the win."),
+    ("RUSH", "PATIENCE", "Fast shortcuts break. Patient builders last."),
+    ("EGO", "HUMBLE", "Ego stops learning. Humble keeps climbing."),
+    ("NOISE", "FOCUS", "Cut the noise and watch your speed double."),
+    ("BLAME", "OWNERSHIP", "The day you own it is the day you win it."),
+    ("SLEEP", "GRIND", "Your morning sets the tone for the whole year."),
+    ("FAKE", "REAL", "Real foundations survive every storm."),
+    ("SCROLL", "BUILD", "Trade scrolling time for building time."),
+    ("DRIFT", "AIM", "Effort without direction burns out fast."),
+    ("WEAK", "STRONG", "Strength is built on the days you feel tired."),
+    ("STOP", "KEEP GOING", "Momentum multiplies every single day."),
+    ("HOPE", "PLAN", "Hope feels good. A plan gets it done."),
+    ("WATCH", "PLAY", "Watching winners never turns you into one."),
+    ("ZERO", "ONE", "Day one separates dreamers from doers."),
+]
+
 def load_history(path: str) -> Dict[str, Any]:
     if os.path.exists(path):
         with open(path, "r", encoding="utf-8") as f:
@@ -189,6 +269,11 @@ def _call_gemini(prompt: str, api_key: str) -> str:
     return data["candidates"][0]["content"]["parts"][0]["text"]
 
 
+def pick_rotating(items, recent_list):
+    candidates = [x for x in items if (x["id"] if isinstance(x, dict) else x) not in recent_list]
+    return random.choice(candidates or items)
+
+
 def pick_scene(history: Dict[str, Any]) -> Dict[str, str]:
     recent = history.get("recent_scenes", [])[-11:]
     candidates = [s for s in SCENE_TYPES if s["id"] not in recent]
@@ -207,18 +292,26 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
     used_topics: List[str] = history.get("used_topics", [])
     scene = pick_scene(history)
     color = pick_color()
+    char_style = pick_rotating(CHARACTER_STYLES, history.get("recent_characters", [])[-5:])
+    theme = pick_rotating(VISUAL_THEMES, history.get("recent_themes", [])[-40:])
+    # Alternate between 2-way and 3-way battles so videos always feel fresh
+    recent_modes = history.get("recent_modes", [])
+    if len(recent_modes) >= 2 and recent_modes[-1] == recent_modes[-2]:
+        mode = 2 if recent_modes[-1] == 3 else 3
+    else:
+        mode = random.choice([2, 3])
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 
     if api_key:
         try:
             recent_str = ", ".join(used_topics[-25:]) or "none"
             prompt = (
-                "Generate ONE viral stickman YouTube Short concept in the 'X vs Y vs Z' format.\n"
+                f"Generate ONE viral stickman YouTube Short concept in the {'X vs Y' if mode == 2 else 'X vs Y vs Z'} format.\n"
                 f"Avoid these already used topics: {recent_str}\n"
                 f"The visual scene is: {scene['title_hook']} ({scene['short_desc']}).\n"
                 "Rules:\n"
-                "- words: array of 3 punchy UPPERCASE mindset words/short phrases (max 11 chars each).\n"
-                "  3rd word is the winning extreme mindset.\n"
+                f"- words: array of {mode} punchy UPPERCASE mindset words/short phrases (max 11 chars each).\n"
+                f"  The last word (#{mode}) is the winning extreme mindset.\n"
                 "- hook: 1 short emotional sentence (max 12 words).\n"
                 "- thoughts: object with keys day1, day30, day100, day365 (each max 4 words).\n"
                 "- seo_title: viral YouTube Shorts title under 75 chars, include 'vs' and '#Shorts'.\n"
@@ -228,16 +321,19 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
             )
             raw = _call_gemini(prompt, api_key)
             ai = json.loads(raw)
-            words = [str(w).strip().upper()[:12] for w in ai["words"][:3]]
-            if len(words) == 3 and " vs ".join(words) not in used_topics:
+            words = [str(w).strip().upper()[:12] for w in ai["words"][:mode]]
+            if len(words) == mode and " vs ".join(words) not in used_topics:
                 plan = {
                     "topic_key": " vs ".join(words),
                     "words": words,
+                    "mode": mode,
                     "hook": str(ai["hook"]).strip(),
                     "scene": scene["id"],
                     "scene_hook": scene["title_hook"],
                     "accent_name": color["name"],
                     "accent_rgb": color["rgb"],
+                    "character_style": char_style,
+                    "theme": theme,
                     "thoughts": {
                         "day1": str(ai["thoughts"]["day1"])[:26],
                         "day30": str(ai["thoughts"]["day30"])[:26],
@@ -254,30 +350,40 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
             print(f"[topic_engine] Gemini fallback triggered: {e}")
 
     # Deterministic fallback bank (no API key required)
-    available = [
-        t for t in FALLBACK_TOPICS
-        if f"{t[0]} vs {t[1]} vs {t[2]}" not in used_topics
-    ]
-    if not available:
-        # Cycle cleanly if all 36 topics have been used
-        available = FALLBACK_TOPICS
+    if mode == 2:
+        available = [t for t in FALLBACK_DUELS if f"{t[0]} vs {t[1]}" not in used_topics]
+        if not available:
+            available = FALLBACK_DUELS
+        w1, w2, hook = random.choice(available)
+        words = [w1, w2]
+        topic_key = f"{w1} vs {w2}"
+        pretty = f"{w1.title()} vs {w2.title()}"
+        q_choices = f"{w1} or {w2}"
+        winner_word = w2
+    else:
+        available = [t for t in FALLBACK_TOPICS if f"{t[0]} vs {t[1]} vs {t[2]}" not in used_topics]
+        if not available:
+            available = FALLBACK_TOPICS
+        w1, w2, w3, hook = random.choice(available)
+        words = [w1, w2, w3]
+        topic_key = f"{w1} vs {w2} vs {w3}"
+        pretty = f"{w1.title()} vs {w2.title()} vs {w3.title()}"
+        q_choices = f"{w1}, {w2}, or {w3}"
+        winner_word = w3
 
-    w1, w2, w3, hook = random.choice(available)
-    topic_key = f"{w1} vs {w2} vs {w3}"
-    title_base = f"{w1.title()} vs {w2.title()} vs {w3.title()}: {scene['title_hook']}"
-    seo_title = f"{title_base} #Shorts"
+    seo_title = f"{pretty}: {scene['title_hook']} #Shorts"
     if len(seo_title) > 95:
-        seo_title = f"{w1.title()} vs {w2.title()} vs {w3.title()} | 365 Days #Shorts"
+        seo_title = f"{pretty} | 365 Days #Shorts"
 
     seo_description = (
-        f"{w1.title()} vs {w2.title()} vs {w3.title()} — facing {scene['short_desc']} over 365 days.\n\n"
+        f"{pretty} — facing {scene['short_desc']} over 365 days.\n\n"
         f"{hook}\n\n"
-        f"Which one are you: {w1}, {w2}, or {w3}? Comment below!\n\n"
+        f"Which one are you: {q_choices}? Comment below!\n\n"
         "#Shorts #Mindset #Discipline #Stickman #Motivation #SelfImprovement #MotoStickers"
     )
     seo_tags = [
-        f"{w1.lower()} vs {w2.lower()} vs {w3.lower()}",
-        w3.lower(),
+        topic_key.lower(),
+        winner_word.lower(),
         "mindset",
         "discipline",
         "stickman animation",
@@ -293,12 +399,15 @@ def generate_content_plan(history_path: str) -> Dict[str, Any]:
 
     return {
         "topic_key": topic_key,
-        "words": [w1, w2, w3],
+        "mode": mode,
+        "words": words,
         "hook": hook,
         "scene": scene["id"],
         "scene_hook": scene["title_hook"],
         "accent_name": color["name"],
         "accent_rgb": color["rgb"],
+        "character_style": char_style,
+        "theme": theme,
         "thoughts": {
             "day1": random.choice(THOUGHT_BANKS["day1"]),
             "day30": random.choice(THOUGHT_BANKS["day30"]),
