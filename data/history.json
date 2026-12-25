@@ -682,6 +682,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-25T04:52:04.421988+00:00",
+      "format": "story",
+      "topic": "story:break_the_loop",
+      "youtube": {
+        "video_id": "UZwnYZB9WyA",
+        "url": "https://www.youtube.com/shorts/UZwnYZB9WyA"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -715,10 +727,10 @@
     "rich vs poor vs giga rich",
     "ai productivity app"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "look_up",
     "escape_the_noise",
-    "wake_up_early"
+    "wake_up_early",
+    "break_the_loop"
   ]
 }
