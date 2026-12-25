@@ -40,10 +40,10 @@
     "STOP vs KEEP GOING",
     "CRAM vs PRACTICE",
     "SPEND vs SAVE vs INVEST",
-    "IGNORE AI vs BUILD WITH AI"
+    "IGNORE AI vs BUILD WITH AI",
+    "WAIT vs EXECUTE"
   ],
   "recent_scenes": [
-    "burning_rope",
     "laser_gates",
     "moving_platforms",
     "rising_water",
@@ -53,7 +53,8 @@
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
-    "spike_pit"
+    "spike_pit",
+    "wall_breaker"
   ],
   "uploads": [
     {
@@ -694,14 +695,26 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-25T08:49:02.509690+00:00",
+      "format": "battle",
+      "topic": "WAIT vs EXECUTE",
+      "youtube": {
+        "video_id": "-X1RRbFOayw",
+        "url": "https://www.youtube.com/shorts/-X1RRbFOayw"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "headband",
     "visor",
     "crowned",
     "classic",
-    "hooded"
+    "hooded",
+    "cape"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -711,23 +724,25 @@
     "bronze_dots",
     "cobalt_stars",
     "slate_pillars",
-    "plum_speedlines"
+    "plum_speedlines",
+    "plum_chevrons"
   ],
   "recent_modes": [
-    3,
     2,
     3,
     2,
     3,
+    2,
     2
   ],
   "recent_trends": [
     "self improvement tips",
     "study motivation compilation",
     "rich vs poor vs giga rich",
-    "ai productivity app"
+    "ai productivity app",
+    "stop procrastinating music"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "escape_the_noise",
     "wake_up_early",
