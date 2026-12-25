@@ -707,6 +707,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-25T12:45:01.839124+00:00",
+      "format": "story",
+      "topic": "story:look_up",
+      "youtube": {
+        "video_id": "Ph4h5VYsM_I",
+        "url": "https://www.youtube.com/shorts/Ph4h5VYsM_I"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -742,10 +754,10 @@
     "ai productivity app",
     "stop procrastinating music"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "escape_the_noise",
     "wake_up_early",
-    "break_the_loop"
+    "break_the_loop",
+    "look_up"
   ]
 }
