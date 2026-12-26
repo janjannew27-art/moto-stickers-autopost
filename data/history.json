@@ -777,6 +777,17 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T12:40:35.469897+00:00",
+      "format": "story",
+      "topic": "story:break_the_loop",
+      "youtube": {
+        "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -818,10 +829,10 @@
     "success habits of the rich",
     "discipline mindset tips"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "look_up",
     "escape_the_noise",
-    "wake_up_early"
+    "wake_up_early",
+    "break_the_loop"
   ]
 }
