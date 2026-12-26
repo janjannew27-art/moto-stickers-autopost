@@ -47,7 +47,6 @@
     "SLEEP vs GRIND"
   ],
   "recent_scenes": [
-    "steep_climb",
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
@@ -57,7 +56,8 @@
     "wall_breaker",
     "burning_rope",
     "laser_gates",
-    "moving_platforms"
+    "moving_platforms",
+    "rising_water"
   ],
   "uploads": [
     {
@@ -788,14 +788,25 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T16:31:02.684580+00:00",
+      "format": "battle",
+      "topic": "CRAM vs READ vs PRACTICE",
+      "youtube": {
+        "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "hooded",
     "cape",
     "headband",
     "visor",
-    "crowned"
+    "crowned",
+    "classic"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -809,15 +820,16 @@
     "plum_chevrons",
     "cobalt_dots",
     "teal_stars",
-    "obsidian_hex_mist"
+    "obsidian_hex_mist",
+    "bronze_grid"
   ],
   "recent_modes": [
-    3,
     2,
     2,
     3,
     2,
-    2
+    2,
+    3
   ],
   "recent_trends": [
     "self improvement tips",
@@ -827,9 +839,10 @@
     "stop procrastinating music",
     "study motivation tiktok compilation",
     "success habits of the rich",
-    "discipline mindset tips"
+    "discipline mindset tips",
+    "study motivation edit"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "escape_the_noise",
     "wake_up_early",
