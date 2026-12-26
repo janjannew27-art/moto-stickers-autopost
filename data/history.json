@@ -42,10 +42,10 @@
     "SPEND vs SAVE vs INVEST",
     "IGNORE AI vs BUILD WITH AI",
     "WAIT vs EXECUTE",
-    "CRAM vs READ vs PRACTICE"
+    "CRAM vs READ vs PRACTICE",
+    "SPEND vs INVEST"
   ],
   "recent_scenes": [
-    "moving_platforms",
     "rising_water",
     "steep_climb",
     "moving_trains",
@@ -55,7 +55,8 @@
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
-    "burning_rope"
+    "burning_rope",
+    "laser_gates"
   ],
   "uploads": [
     {
@@ -742,14 +743,25 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T00:46:37.364144+00:00",
+      "format": "battle",
+      "topic": "SPEND vs INVEST",
+      "youtube": {
+        "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "crowned",
     "classic",
     "hooded",
     "cape",
-    "headband"
+    "headband",
+    "visor"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -761,15 +773,16 @@
     "slate_pillars",
     "plum_speedlines",
     "plum_chevrons",
-    "cobalt_dots"
+    "cobalt_dots",
+    "teal_stars"
   ],
   "recent_modes": [
-    3,
     2,
     3,
     2,
     2,
-    3
+    3,
+    2
   ],
   "recent_trends": [
     "self improvement tips",
@@ -777,9 +790,10 @@
     "rich vs poor vs giga rich",
     "ai productivity app",
     "stop procrastinating music",
-    "study motivation tiktok compilation"
+    "study motivation tiktok compilation",
+    "success habits of the rich"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "break_the_loop",
     "look_up",
