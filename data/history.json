@@ -47,7 +47,6 @@
     "SLEEP vs GRIND"
   ],
   "recent_scenes": [
-    "moving_trains",
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
@@ -57,7 +56,8 @@
     "burning_rope",
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -810,14 +810,25 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T00:42:24.470204+00:00",
+      "format": "battle",
+      "topic": "SPEND vs INVEST",
+      "youtube": {
+        "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "cape",
     "headband",
     "visor",
     "crowned",
-    "classic"
+    "classic",
+    "hooded"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -832,15 +843,16 @@
     "cobalt_dots",
     "teal_stars",
     "obsidian_hex_mist",
-    "bronze_grid"
+    "bronze_grid",
+    "bronze_hex_mist"
   ],
   "recent_modes": [
-    2,
     2,
     3,
     2,
     2,
-    3
+    3,
+    2
   ],
   "recent_trends": [
     "self improvement tips",
@@ -851,9 +863,10 @@
     "study motivation tiktok compilation",
     "success habits of the rich",
     "discipline mindset tips",
-    "study motivation edit"
+    "study motivation edit",
+    "rich vs poor minecraft"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "wake_up_early",
     "break_the_loop",
