@@ -47,7 +47,6 @@
     "SLEEP vs GRIND"
   ],
   "recent_scenes": [
-    "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
@@ -57,7 +56,8 @@
     "moving_platforms",
     "rising_water",
     "steep_climb",
-    "moving_trains"
+    "moving_trains",
+    "collapsing_bridge"
   ],
   "uploads": [
     {
@@ -854,14 +854,25 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T16:31:40.514952+00:00",
+      "format": "battle",
+      "topic": "SPEND vs SAVE vs INVEST",
+      "youtube": {
+        "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "visor",
     "crowned",
     "classic",
     "hooded",
-    "cape"
+    "cape",
+    "headband"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -878,14 +889,15 @@
     "obsidian_hex_mist",
     "bronze_grid",
     "bronze_hex_mist",
-    "slate_scanlines"
+    "slate_scanlines",
+    "pine_speedlines"
   ],
   "recent_modes": [
-    3,
     2,
     2,
     3,
     2,
+    3,
     3
   ],
   "recent_trends": [
@@ -899,9 +911,10 @@
     "discipline mindset tips",
     "study motivation edit",
     "rich vs poor minecraft",
-    "money habits gucci mane"
+    "money habits gucci mane",
+    "money habits (bonus) key glock"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "look_up",
     "escape_the_noise",
