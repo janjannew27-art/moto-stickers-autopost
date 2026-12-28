@@ -595,6 +595,25 @@ def draw_scene_lane(img, draw, lane_idx, mode, y, scene_id, t, day_num,
     else:
         draw_particles(draw, 995, y - 90, t, WINNER_FINISH_T, accent_rgb, count=30, spread=185.0, multicolor=True)
 
+    # Expressive mini speech bubble on characters for personality & humor!
+    btxt = None
+    if not is_winner and t < fail_t and 2.5 < t < 7.0 and lane_idx == 0:
+        btxt = "Easy!"
+    elif not is_winner and fail_t - 1.2 < t < fail_t:
+        btxt = "Wait..!"
+    elif is_winner and 12.0 < t < 16.5:
+        btxt = "Keep going!"
+    elif is_winner and t >= WINNER_FINISH_T:
+        btxt = "MADE IT!"
+    if btxt:
+        fb = ImageFont.truetype(FONT_BOLD, 22)
+        bb = draw.textbbox((0, 0), btxt, font=fb)
+        bw_t = bb[2] - bb[0]
+        bx = clamp(char_x - bw_t // 2, 30, DESIGN_W - bw_t - 50)
+        by = char_y - (188 * scale)
+        draw.rounded_rectangle([bx - 12, by - 6, bx + bw_t + 12, by + 30], radius=14, fill=(18, 22, 30), outline=accent_rgb if is_winner else LIGHT_GRAY, width=2)
+        draw.text((bx, by), btxt, font=fb, fill=accent_rgb if is_winner else WHITE)
+
     # Lane label + live progress badge
     font_lbl = ImageFont.truetype(FONT_BOLD, 40 if mode == 2 else 34)
     font_stat = ImageFont.truetype(FONT_BOLD, 28 if mode == 2 else 26)
@@ -735,6 +754,12 @@ def render_frame(t, plan, out_w, out_h):
     else:
         day_num = continuous_day(t)
         day_lbl = f"DAY {day_num}"
+        for ms in (100, 200, 300, 365):
+            if abs(day_num - ms) <= 6:
+                mp = clamp(1.0 - abs(day_num - ms) / 6.0)
+                rr = int(58 + (1.0 - mp) * 70)
+                draw.ellipse([DESIGN_W // 2 - rr, 108 - rr, DESIGN_W // 2 + rr, 108 + rr], outline=accent_rgb, width=max(2, int(6 * mp)))
+                break
         bd = draw.textbbox((0, 0), day_lbl, font=font_hud)
         draw.text(((DESIGN_W - (bd[2] - bd[0])) // 2, 62), day_lbl, font=font_hud, fill=accent_rgb)
 
@@ -788,6 +813,18 @@ def render_frame(t, plan, out_w, out_h):
                 cx, cy, cstate, cphase, accent_rgb, words[idx],
                 char_style, theme,
             )
+
+    if t < ACTION_DURATION:
+        ry = DESIGN_H - 132
+        rx0, rx1 = 140, DESIGN_W - 140
+        draw.line([(rx0, ry), (rx1, ry)], fill=(48, 54, 68), width=6)
+        for ridx in range(mode):
+            rcx, _, _, _ = compute_char_motion(ridx, mode, scene_id, t)
+            u = clamp((rcx - LEFT_END) / SPAN)
+            dot_x = int(lerp(rx0, rx1, u))
+            dot_c = accent_rgb if ridx == mode - 1 else (160, 168, 184)
+            dr = 11 if ridx == mode - 1 else 8
+            draw.ellipse([dot_x - dr, ry - dr, dot_x + dr, ry + dr], fill=dot_c)
 
     bw = draw.textlength(brand, font=font_brand)
     draw.text(((DESIGN_W - bw) // 2, DESIGN_H - 68), brand, font=font_brand, fill=(95, 100, 112))
