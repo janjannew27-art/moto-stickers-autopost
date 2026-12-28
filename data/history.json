@@ -933,6 +933,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T16:51:27.224821+00:00",
+      "format": "story",
+      "topic": "story:wake_up_early",
+      "youtube": {
+        "video_id": "l2N6o3eYpro",
+        "url": "https://www.youtube.com/shorts/l2N6o3eYpro"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -988,10 +1000,10 @@
     "self improvement jeni",
     "stop procrastinating now"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "break_the_loop",
     "look_up",
-    "escape_the_noise"
+    "escape_the_noise",
+    "wake_up_early"
   ]
 }
