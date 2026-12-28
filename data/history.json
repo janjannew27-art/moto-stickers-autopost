@@ -44,10 +44,10 @@
     "WAIT vs EXECUTE",
     "CRAM vs READ vs PRACTICE",
     "SPEND vs INVEST",
-    "SLEEP vs GRIND"
+    "SLEEP vs GRIND",
+    "BLAME vs OWNERSHIP"
   ],
   "recent_scenes": [
-    "breaking_bridge",
     "spike_pit",
     "wall_breaker",
     "burning_rope",
@@ -57,7 +57,8 @@
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
-    "falling_floor"
+    "falling_floor",
+    "rolling_boulder"
   ],
   "uploads": [
     {
@@ -898,14 +899,25 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T08:57:09.219717+00:00",
+      "format": "battle",
+      "topic": "BLAME vs OWNERSHIP",
+      "youtube": {
+        "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "classic",
     "hooded",
     "cape",
     "headband",
-    "visor"
+    "visor",
+    "crowned"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -924,14 +936,15 @@
     "bronze_hex_mist",
     "slate_scanlines",
     "pine_speedlines",
-    "teal_dots"
+    "teal_dots",
+    "obsidian_speedlines"
   ],
   "recent_modes": [
-    2,
     3,
     2,
     3,
     3,
+    2,
     2
   ],
   "recent_trends": [
@@ -947,9 +960,10 @@
     "rich vs poor minecraft",
     "money habits gucci mane",
     "money habits (bonus) key glock",
-    "money habits"
+    "money habits",
+    "self improvement jeni"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "wake_up_early",
     "break_the_loop",
