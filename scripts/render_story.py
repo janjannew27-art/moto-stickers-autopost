@@ -78,6 +78,28 @@ STORIES = [
         "desc": "Everyone chased distraction while one person silenced it and built a real life.\n\n#Shorts #Focus #DeepWork #StickmanAnimation #Motivation #Mindset #MotoStickers",
         "tags": ["focus", "silence the noise", "deep work", "stickman animation", "motivation", "mindset", "shorts", "moto stickers"],
     },
+    {
+        "id": "chase_the_light",
+        "title": "Everyone Walked in Circles Until One Chased the Light #Shorts",
+        "badge": "NOW",
+        "line1": "STOP CIRCLING.",
+        "line2": "CHASE THE LIGHT.",
+        "wall_rgb": [46, 224, 148],
+        "wall_deep": [12, 68, 48],
+        "desc": "Everyone repeated yesterday on autopilot until one person broke out and chased the light.\n\n#Shorts #GrowthMindset #StickmanAnimation #Motivation #Discipline #MotoStickers",
+        "tags": ["chase the light", "comfort zone", "stickman animation", "motivation", "mindset", "discipline", "shorts", "moto stickers"],
+    },
+    {
+        "id": "drop_the_weight",
+        "title": "They Carried Yesterday Until One Let It Go #Shorts",
+        "badge": "FREE",
+        "line1": "LET IT GO.",
+        "line2": "MOVE FORWARD.",
+        "wall_rgb": [255, 198, 52],
+        "wall_deep": [98, 72, 16],
+        "desc": "Past mistakes slow down everyone who refuses to drop them. One person finally let go.\n\n#Shorts #LetGo #MentalStrength #StickmanAnimation #Motivation #MotoStickers",
+        "tags": ["let go", "move forward", "mental strength", "stickman animation", "motivation", "mindset", "shorts", "moto stickers"],
+    },
 ]
 
 
@@ -503,6 +525,36 @@ def render_story_frame(t: float, story: dict, out_w: int, out_h: int) -> Image.I
             draw_stickman(draw, img, cx, belt_y, scale=1.08, phase=t * 0.5 + ci, fill=mix_color(CROWD_GRAY, HERO_WHITE, 0.65 * dawn), slouch=0.0, head_tilt=0.95, pose="stand", phone=False)
         add_glow(img, DESIGN_W // 2, belt_y - 140, 190, SUNRISE_GOLD, 0.42 * dawn)
         draw_stickman(draw, img, DESIGN_W // 2, belt_y + 20, scale=1.34, phase=t * 0.5, fill=HERO_WHITE, slouch=0.0, head_tilt=1.0, pose="stand", phone=False)
+
+    # Floating cinematic atmosphere motes (crimson/accent embers -> golden sunrise motes)
+    mote_col = SUNRISE_GOLD if t >= 32.0 else wall_rgb
+    for mk in range(18):
+        mx = (mk * 173 + int(math.sin(t * 0.9 + mk) * 28)) % DESIGN_W
+        my = int(((mk * 271 + 90) - t * (34 + (mk % 4) * 14)) % DESIGN_H)
+        mr = 3 if mk % 3 == 0 else 2
+        draw.ellipse([mx - mr, my - mr, mx + mr, my + mr], fill=mote_col)
+
+    # Crisp minimal story captions for instant silent retention!
+    cap = None
+    if 0.6 <= t < 4.5:
+        cap = "EVERYONE LOOKED DOWN."
+    elif 9.6 <= t < 13.6:
+        cap = "ONE MOMENT CHANGED EVERYTHING."
+    elif 14.5 <= t < 19.2:
+        cap = "NOBODY ELSE LISTENED."
+    elif 20.5 <= t < 25.5:
+        cap = "SO THEY BROKE FREE."
+    elif 32.8 <= t < 37.5:
+        cap = "AND EVERYONE WOKE UP."
+
+    if cap:
+        f_cap = ImageFont.truetype(FONT_DISPLAY, 58)
+        bc = draw.textbbox((0, 0), cap, font=f_cap)
+        cw = bc[2] - bc[0]
+        cx = (DESIGN_W - cw) // 2
+        # Subtle dark backdrop pill for crystal-clear phone readability
+        draw.rounded_rectangle([cx - 28, 126, cx + cw + 28, 206], radius=24, fill=(10, 12, 18, 195))
+        draw.text((cx, 134), cap, font=f_cap, fill=SUNRISE_GOLD if t >= 32.0 else HERO_WHITE)
 
     f_wm = ImageFont.truetype(FONT_BOLD, 24)
     bw = draw.textlength(brand, font=f_wm)
