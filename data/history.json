@@ -46,10 +46,10 @@
     "SPEND vs INVEST",
     "SLEEP vs GRIND",
     "BLAME vs OWNERSHIP",
-    "WAIT vs PLAN vs EXECUTE"
+    "WAIT vs PLAN vs EXECUTE",
+    "IGNORE AI vs USE AI vs BUILD WITH AI"
   ],
   "recent_scenes": [
-    "moving_platforms",
     "rising_water",
     "steep_climb",
     "moving_trains",
@@ -59,7 +59,8 @@
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
-    "burning_rope"
+    "burning_rope",
+    "laser_gates"
   ],
   "uploads": [
     {
@@ -1017,14 +1018,26 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-29T08:50:58.929696+00:00",
+      "format": "battle",
+      "topic": "IGNORE AI vs USE AI vs BUILD WITH AI",
+      "youtube": {
+        "video_id": "lG6QjxAYOXU",
+        "url": "https://www.youtube.com/shorts/lG6QjxAYOXU"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "crowned",
     "classic",
     "hooded",
     "cape",
-    "headband"
+    "headband",
+    "visor"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1048,14 +1061,15 @@
     "obsidian_stars",
     "emerald_chevrons",
     "cobalt_radar",
-    "midnight_radar"
+    "midnight_radar",
+    "obsidian_horizon"
   ],
   "recent_modes": [
-    2,
     2,
     3,
     2,
     2,
+    3,
     3
   ],
   "recent_trends": [
@@ -1076,9 +1090,10 @@
     "stop procrastinating now",
     "productivity tips and tricks",
     "ai productivity system",
-    "study motivation song"
+    "study motivation song",
+    "ai productivity"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "drop_the_weight",
     "look_up",
