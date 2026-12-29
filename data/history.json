@@ -1005,6 +1005,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-29T05:47:32.589413+00:00",
+      "format": "story",
+      "topic": "story:chase_the_light",
+      "youtube": {
+        "video_id": "sU6SDxp-FHA",
+        "url": "https://www.youtube.com/shorts/sU6SDxp-FHA"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -1066,10 +1078,10 @@
     "ai productivity system",
     "study motivation song"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "wake_up_early",
     "drop_the_weight",
-    "look_up"
+    "look_up",
+    "chase_the_light"
   ]
 }
