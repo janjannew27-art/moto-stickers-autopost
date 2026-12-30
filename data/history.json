@@ -51,7 +51,6 @@
     "EXCUSES vs DISCIPLINE"
   ],
   "recent_scenes": [
-    "steep_climb",
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
@@ -61,7 +60,8 @@
     "wall_breaker",
     "burning_rope",
     "laser_gates",
-    "moving_platforms"
+    "moving_platforms",
+    "rising_water"
   ],
   "uploads": [
     {
@@ -1067,14 +1067,26 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T00:45:34.998257+00:00",
+      "format": "battle",
+      "topic": "WAIT vs EXECUTE",
+      "youtube": {
+        "video_id": "iJ-fngJYMWI",
+        "url": "https://www.youtube.com/shorts/iJ-fngJYMWI"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "hooded",
     "cape",
     "headband",
     "visor",
-    "crowned"
+    "crowned",
+    "classic"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1100,14 +1112,15 @@
     "cobalt_radar",
     "midnight_radar",
     "obsidian_horizon",
-    "plum_stars"
+    "plum_stars",
+    "dusk_stars"
   ],
   "recent_modes": [
-    3,
     2,
     2,
     3,
     3,
+    2,
     2
   ],
   "recent_trends": [
@@ -1130,9 +1143,10 @@
     "ai productivity system",
     "study motivation song",
     "ai productivity",
-    "fitness discipline mindset"
+    "fitness discipline mindset",
+    "productivity tips at work"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "chase_the_light",
     "escape_the_noise",
