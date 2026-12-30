@@ -1079,6 +1079,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T04:51:57.086879+00:00",
+      "format": "story",
+      "topic": "story:look_up",
+      "youtube": {
+        "video_id": "fBtoC_tvsKA",
+        "url": "https://www.youtube.com/shorts/fBtoC_tvsKA"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -1146,10 +1158,10 @@
     "fitness discipline mindset",
     "productivity tips at work"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "chase_the_light",
     "escape_the_noise",
-    "break_the_loop"
+    "break_the_loop",
+    "look_up"
   ]
 }
