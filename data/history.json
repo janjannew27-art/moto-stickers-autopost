@@ -51,7 +51,6 @@
     "EXCUSES vs DISCIPLINE"
   ],
   "recent_scenes": [
-    "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
@@ -61,7 +60,8 @@
     "laser_gates",
     "moving_platforms",
     "rising_water",
-    "steep_climb"
+    "steep_climb",
+    "moving_trains"
   ],
   "uploads": [
     {
@@ -1115,14 +1115,26 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T16:42:23.274186+00:00",
+      "format": "battle",
+      "topic": "CRAM vs PRACTICE",
+      "youtube": {
+        "video_id": "RRboEO9U_dY",
+        "url": "https://www.youtube.com/shorts/RRboEO9U_dY"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "headband",
     "visor",
     "crowned",
     "classic",
-    "hooded"
+    "hooded",
+    "cape"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1150,15 +1162,16 @@
     "obsidian_horizon",
     "plum_stars",
     "dusk_stars",
-    "bronze_scanlines"
+    "bronze_scanlines",
+    "plum_radar"
   ],
   "recent_modes": [
-    2,
     3,
     3,
     2,
     2,
-    3
+    3,
+    2
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1182,9 +1195,10 @@
     "ai productivity",
     "fitness discipline mindset",
     "productivity tips at work",
-    "success habits of billionaires"
+    "success habits of billionaires",
+    "productivity tips for high school students"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "break_the_loop",
     "look_up",
