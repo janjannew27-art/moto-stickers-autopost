@@ -51,7 +51,6 @@
     "EXCUSES vs DISCIPLINE"
   ],
   "recent_scenes": [
-    "moving_trains",
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
@@ -61,7 +60,8 @@
     "burning_rope",
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -1091,14 +1091,26 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T08:50:51.410236+00:00",
+      "format": "battle",
+      "topic": "IGNORE AI vs USE AI vs BUILD WITH AI",
+      "youtube": {
+        "video_id": "hWdybK4GqEM",
+        "url": "https://www.youtube.com/shorts/hWdybK4GqEM"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "cape",
     "headband",
     "visor",
     "crowned",
-    "classic"
+    "classic",
+    "hooded"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1125,15 +1137,16 @@
     "midnight_radar",
     "obsidian_horizon",
     "plum_stars",
-    "dusk_stars"
+    "dusk_stars",
+    "bronze_scanlines"
   ],
   "recent_modes": [
     2,
-    2,
     3,
     3,
     2,
-    2
+    2,
+    3
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1156,9 +1169,10 @@
     "study motivation song",
     "ai productivity",
     "fitness discipline mindset",
-    "productivity tips at work"
+    "productivity tips at work",
+    "success habits of billionaires"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "escape_the_noise",
     "break_the_loop",
