@@ -1103,6 +1103,18 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T12:47:13.569872+00:00",
+      "format": "story",
+      "topic": "story:drop_the_weight",
+      "youtube": {
+        "video_id": "It2pl_1a3nw",
+        "url": "https://www.youtube.com/shorts/It2pl_1a3nw"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -1172,10 +1184,10 @@
     "productivity tips at work",
     "success habits of billionaires"
   ],
-  "last_format": "battle",
+  "last_format": "story",
   "recent_stories": [
-    "escape_the_noise",
     "break_the_loop",
-    "look_up"
+    "look_up",
+    "drop_the_weight"
   ]
 }
