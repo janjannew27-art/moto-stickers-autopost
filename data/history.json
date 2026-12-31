@@ -49,10 +49,10 @@
     "WAIT vs PLAN vs EXECUTE",
     "IGNORE AI vs USE AI vs BUILD WITH AI",
     "EXCUSES vs DISCIPLINE",
-    "DRIFT vs AIM"
+    "DRIFT vs AIM",
+    "EGO vs HUMBLE"
   ],
   "recent_scenes": [
-    "burning_rope",
     "laser_gates",
     "moving_platforms",
     "rising_water",
@@ -62,7 +62,8 @@
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
-    "spike_pit"
+    "spike_pit",
+    "wall_breaker"
   ],
   "uploads": [
     {
@@ -1217,14 +1218,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:43:49.724274+00:00",
+      "format": "horizontal_battle",
+      "dna_fingerprint": "6dbb54364730",
+      "topic": "EGO vs HUMBLE",
+      "youtube": {
+        "video_id": "SHq5zVOn1uM",
+        "url": "https://www.youtube.com/shorts/SHq5zVOn1uM"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "headband",
     "visor",
     "crowned",
     "classic",
-    "hooded"
+    "hooded",
+    "cape"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1258,15 +1272,16 @@
     "bronze_pillars",
     "slate_grid",
     "teal_scanlines",
-    "cobalt_speedlines"
+    "cobalt_speedlines",
+    "pine_scanlines"
   ],
   "recent_modes": [
-    2,
     2,
     3,
     2,
     2,
-    3
+    3,
+    2
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1296,9 +1311,10 @@
     "ai productivity tips",
     "money habits instrumental",
     "stop procrastination subliminal",
-    "stop procrastination hypnosis"
+    "stop procrastination hypnosis",
+    "discipline mindset podcast"
   ],
-  "last_format": "isometric_stairs",
+  "last_format": "horizontal_battle",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1310,40 +1326,44 @@
     "13666e99114f",
     "3310f8c8511e",
     "534348f007ef",
-    "efba3de0d400"
+    "efba3de0d400",
+    "6dbb54364730"
   ],
   "recent_formats": [
     "gate_sprint",
     "story",
     "gravity_drop",
     "bar_chart_race",
-    "isometric_stairs"
+    "isometric_stairs",
+    "horizontal_battle"
   ],
   "recent_color_modes": [
-    "deep_dark",
     "light_editorial",
     "duotone_gradient",
-    "deep_dark"
+    "deep_dark",
+    "cyber_dusk"
   ],
   "recent_patterns": [
     "radar_waves",
     "drift_bokeh",
     "topo_contours",
     "vertical_rain",
-    "circuit_traces"
+    "circuit_traces",
+    "starfield_constellation"
   ],
   "recent_heads": [
     "hollow_ring",
     "circle",
     "cape_hero",
     "crowned",
-    "hex_head"
+    "hex_head",
+    "visor_head"
   ],
   "recent_title_styles": [
-    "editorial_left",
     "floating_clean",
     "boxed_stamp",
     "underline_bar",
-    "pill_badge"
+    "pill_badge",
+    "bracket_frame"
   ]
 }
