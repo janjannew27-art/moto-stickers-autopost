@@ -1165,6 +1165,19 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T02:41:48.465439+00:00",
+      "format": "story",
+      "dna_fingerprint": "13666e99114f",
+      "topic": "story:break_the_loop",
+      "youtube": {
+        "video_id": "UXI30uH7PN8",
+        "url": "https://www.youtube.com/shorts/UXI30uH7PN8"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
@@ -1240,28 +1253,35 @@
     "byu vs georgia",
     "ai productivity tips"
   ],
-  "last_format": "gate_sprint",
+  "last_format": "story",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
-    "escape_the_noise"
+    "escape_the_noise",
+    "break_the_loop"
   ],
   "used_dna": [
-    "c580f2e97e12"
+    "c580f2e97e12",
+    "13666e99114f"
   ],
   "recent_formats": [
-    "gate_sprint"
+    "gate_sprint",
+    "story"
   ],
   "recent_color_modes": [
-    "cyber_dusk"
+    "cyber_dusk",
+    "deep_dark"
   ],
   "recent_patterns": [
-    "radar_waves"
+    "radar_waves",
+    "drift_bokeh"
   ],
   "recent_heads": [
-    "hollow_ring"
+    "hollow_ring",
+    "circle"
   ],
   "recent_title_styles": [
-    "editorial_left"
+    "editorial_left",
+    "floating_clean"
   ]
 }
