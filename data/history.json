@@ -52,7 +52,6 @@
     "DRIFT vs AIM"
   ],
   "recent_scenes": [
-    "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
     "wall_breaker",
@@ -62,7 +61,8 @@
     "rising_water",
     "steep_climb",
     "moving_trains",
-    "collapsing_bridge"
+    "collapsing_bridge",
+    "falling_floor"
   ],
   "uploads": [
     {
@@ -1152,14 +1152,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T02:37:57.194730+00:00",
+      "format": "gate_sprint",
+      "dna_fingerprint": "c580f2e97e12",
+      "topic": "IGNORE AI vs USE AI vs BUILD WITH AI",
+      "youtube": {
+        "video_id": "nNmJk6JlvbQ",
+        "url": "https://www.youtube.com/shorts/nNmJk6JlvbQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "crowned",
     "classic",
     "hooded",
     "cape",
-    "headband"
+    "headband",
+    "visor"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1189,15 +1202,16 @@
     "dusk_stars",
     "bronze_scanlines",
     "plum_radar",
-    "steel_horizon"
+    "steel_horizon",
+    "bronze_pillars"
   ],
   "recent_modes": [
-    3,
     2,
     2,
     3,
     2,
-    2
+    2,
+    3
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1223,12 +1237,31 @@
     "productivity tips at work",
     "success habits of billionaires",
     "productivity tips for high school students",
-    "byu vs georgia"
+    "byu vs georgia",
+    "ai productivity tips"
   ],
-  "last_format": "battle",
+  "last_format": "gate_sprint",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
     "escape_the_noise"
+  ],
+  "used_dna": [
+    "c580f2e97e12"
+  ],
+  "recent_formats": [
+    "gate_sprint"
+  ],
+  "recent_color_modes": [
+    "cyber_dusk"
+  ],
+  "recent_patterns": [
+    "radar_waves"
+  ],
+  "recent_heads": [
+    "hollow_ring"
+  ],
+  "recent_title_styles": [
+    "editorial_left"
   ]
 }
