@@ -52,7 +52,6 @@
     "DRIFT vs AIM"
   ],
   "recent_scenes": [
-    "spike_pit",
     "wall_breaker",
     "burning_rope",
     "laser_gates",
@@ -62,7 +61,8 @@
     "moving_trains",
     "collapsing_bridge",
     "falling_floor",
-    "rolling_boulder"
+    "rolling_boulder",
+    "breaking_bridge"
   ],
   "uploads": [
     {
@@ -1191,14 +1191,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T08:48:09.418405+00:00",
+      "format": "bar_chart_race",
+      "dna_fingerprint": "534348f007ef",
+      "topic": "WAIT vs EXECUTE",
+      "youtube": {
+        "video_id": "9M4cj9JXkYU",
+        "url": "https://www.youtube.com/shorts/9M4cj9JXkYU"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "hooded",
     "cape",
     "headband",
     "visor",
-    "crowned"
+    "crowned",
+    "classic"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1230,14 +1243,15 @@
     "plum_radar",
     "steel_horizon",
     "bronze_pillars",
-    "slate_grid"
+    "slate_grid",
+    "teal_scanlines"
   ],
   "recent_modes": [
-    2,
     3,
     2,
     2,
     3,
+    2,
     2
   ],
   "recent_trends": [
@@ -1266,9 +1280,10 @@
     "productivity tips for high school students",
     "byu vs georgia",
     "ai productivity tips",
-    "money habits instrumental"
+    "money habits instrumental",
+    "stop procrastination subliminal"
   ],
-  "last_format": "gravity_drop",
+  "last_format": "bar_chart_race",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1278,31 +1293,37 @@
   "used_dna": [
     "c580f2e97e12",
     "13666e99114f",
-    "3310f8c8511e"
+    "3310f8c8511e",
+    "534348f007ef"
   ],
   "recent_formats": [
     "gate_sprint",
     "story",
-    "gravity_drop"
+    "gravity_drop",
+    "bar_chart_race"
   ],
   "recent_color_modes": [
     "cyber_dusk",
     "deep_dark",
-    "light_editorial"
+    "light_editorial",
+    "duotone_gradient"
   ],
   "recent_patterns": [
     "radar_waves",
     "drift_bokeh",
-    "topo_contours"
+    "topo_contours",
+    "vertical_rain"
   ],
   "recent_heads": [
     "hollow_ring",
     "circle",
-    "cape_hero"
+    "cape_hero",
+    "crowned"
   ],
   "recent_title_styles": [
     "editorial_left",
     "floating_clean",
-    "boxed_stamp"
+    "boxed_stamp",
+    "underline_bar"
   ]
 }
