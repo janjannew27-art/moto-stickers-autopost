@@ -48,10 +48,10 @@
     "BLAME vs OWNERSHIP",
     "WAIT vs PLAN vs EXECUTE",
     "IGNORE AI vs USE AI vs BUILD WITH AI",
-    "EXCUSES vs DISCIPLINE"
+    "EXCUSES vs DISCIPLINE",
+    "DRIFT vs AIM"
   ],
   "recent_scenes": [
-    "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
     "spike_pit",
@@ -61,7 +61,8 @@
     "moving_platforms",
     "rising_water",
     "steep_climb",
-    "moving_trains"
+    "moving_trains",
+    "collapsing_bridge"
   ],
   "uploads": [
     {
@@ -1139,14 +1140,26 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T00:43:23.266381+00:00",
+      "format": "battle",
+      "topic": "DRIFT vs AIM",
+      "youtube": {
+        "video_id": "Ps3Q-nCz4uQ",
+        "url": "https://www.youtube.com/shorts/Ps3Q-nCz4uQ"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "visor",
     "crowned",
     "classic",
     "hooded",
-    "cape"
+    "cape",
+    "headband"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1175,14 +1188,15 @@
     "plum_stars",
     "dusk_stars",
     "bronze_scanlines",
-    "plum_radar"
+    "plum_radar",
+    "steel_horizon"
   ],
   "recent_modes": [
     3,
-    3,
     2,
     2,
     3,
+    2,
     2
   ],
   "recent_trends": [
@@ -1208,9 +1222,10 @@
     "fitness discipline mindset",
     "productivity tips at work",
     "success habits of billionaires",
-    "productivity tips for high school students"
+    "productivity tips for high school students",
+    "byu vs georgia"
   ],
-  "last_format": "story",
+  "last_format": "battle",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
