@@ -52,7 +52,6 @@
     "DRIFT vs AIM"
   ],
   "recent_scenes": [
-    "wall_breaker",
     "burning_rope",
     "laser_gates",
     "moving_platforms",
@@ -62,7 +61,8 @@
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
-    "breaking_bridge"
+    "breaking_bridge",
+    "spike_pit"
   ],
   "uploads": [
     {
@@ -1204,14 +1204,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T12:45:32.157161+00:00",
+      "format": "isometric_stairs",
+      "dna_fingerprint": "efba3de0d400",
+      "topic": "WAIT vs PLAN vs EXECUTE",
+      "youtube": {
+        "video_id": "JhwFvA7tlyE",
+        "url": "https://www.youtube.com/shorts/JhwFvA7tlyE"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "cape",
     "headband",
     "visor",
     "crowned",
-    "classic"
+    "classic",
+    "hooded"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1244,15 +1257,16 @@
     "steel_horizon",
     "bronze_pillars",
     "slate_grid",
-    "teal_scanlines"
+    "teal_scanlines",
+    "cobalt_speedlines"
   ],
   "recent_modes": [
-    3,
     2,
     2,
     3,
     2,
-    2
+    2,
+    3
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1281,9 +1295,10 @@
     "byu vs georgia",
     "ai productivity tips",
     "money habits instrumental",
-    "stop procrastination subliminal"
+    "stop procrastination subliminal",
+    "stop procrastination hypnosis"
   ],
-  "last_format": "bar_chart_race",
+  "last_format": "isometric_stairs",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1294,36 +1309,41 @@
     "c580f2e97e12",
     "13666e99114f",
     "3310f8c8511e",
-    "534348f007ef"
+    "534348f007ef",
+    "efba3de0d400"
   ],
   "recent_formats": [
     "gate_sprint",
     "story",
     "gravity_drop",
-    "bar_chart_race"
+    "bar_chart_race",
+    "isometric_stairs"
   ],
   "recent_color_modes": [
-    "cyber_dusk",
     "deep_dark",
     "light_editorial",
-    "duotone_gradient"
+    "duotone_gradient",
+    "deep_dark"
   ],
   "recent_patterns": [
     "radar_waves",
     "drift_bokeh",
     "topo_contours",
-    "vertical_rain"
+    "vertical_rain",
+    "circuit_traces"
   ],
   "recent_heads": [
     "hollow_ring",
     "circle",
     "cape_hero",
-    "crowned"
+    "crowned",
+    "hex_head"
   ],
   "recent_title_styles": [
     "editorial_left",
     "floating_clean",
     "boxed_stamp",
-    "underline_bar"
+    "underline_bar",
+    "pill_badge"
   ]
 }
