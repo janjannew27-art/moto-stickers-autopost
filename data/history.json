@@ -50,10 +50,10 @@
     "IGNORE AI vs USE AI vs BUILD WITH AI",
     "EXCUSES vs DISCIPLINE",
     "DRIFT vs AIM",
-    "EGO vs HUMBLE"
+    "EGO vs HUMBLE",
+    "SCROLL vs CREATE"
   ],
   "recent_scenes": [
-    "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
@@ -63,7 +63,8 @@
     "laser_gates",
     "moving_platforms",
     "rising_water",
-    "steep_climb"
+    "steep_climb",
+    "moving_trains"
   ],
   "uploads": [
     {
@@ -1309,14 +1310,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T20:30:43.550668+00:00",
+      "format": "pendulum_bridge",
+      "dna_fingerprint": "44d3feefe88e",
+      "topic": "SCROLL vs CREATE",
+      "youtube": {
+        "video_id": "qF2YK98s1lM",
+        "url": "https://www.youtube.com/shorts/qF2YK98s1lM"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "headband",
     "visor",
     "crowned",
     "classic",
-    "hooded"
+    "hooded",
+    "cape"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1356,15 +1370,16 @@
     "indigo_speedlines",
     "emerald_stars",
     "indigo_chevrons",
-    "indigo_scanlines"
+    "indigo_scanlines",
+    "emerald_hex_mist"
   ],
   "recent_modes": [
-    2,
     3,
     2,
     2,
     3,
-    3
+    3,
+    2
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1400,9 +1415,10 @@
     "stop procrastinating motivation",
     "yoga and fitness discipline",
     "productivity tips best products 2026",
-    "ai productivity coach"
+    "ai productivity coach",
+    "self improvement videos"
   ],
-  "last_format": "story",
+  "last_format": "pendulum_bridge",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1422,26 +1438,26 @@
     "1c5e570fce30",
     "65bc06c0478d",
     "04ad022cd110",
-    "94846a2f1eaf"
+    "94846a2f1eaf",
+    "44d3feefe88e"
   ],
   "recent_formats": [
-    "isometric_stairs",
     "horizontal_battle",
     "pendulum_bridge",
     "split_versus",
     "gravity_drop",
     "vertical_tower",
     "isometric_stairs",
-    "story"
+    "story",
+    "pendulum_bridge"
   ],
   "recent_color_modes": [
-    "noir_high_contrast",
     "deep_dark",
     "pastel_slate",
-    "cyber_dusk"
+    "cyber_dusk",
+    "light_editorial"
   ],
   "recent_patterns": [
-    "radar_waves",
     "drift_bokeh",
     "topo_contours",
     "vertical_rain",
@@ -1452,23 +1468,24 @@
     "aurora_ribbons",
     "floating_shards",
     "topo_contours",
-    "halftone_dots"
+    "halftone_dots",
+    "vertical_rain"
   ],
   "recent_heads": [
-    "hex_head",
     "visor_head",
     "aura_orb",
     "scarf_flow",
     "minimal_dot",
     "rounded_square",
     "visor_head",
-    "circle"
+    "circle",
+    "hex_head"
   ],
   "recent_title_styles": [
-    "editorial_left",
     "floating_clean",
     "diagonal_banner",
     "pill_badge",
-    "boxed_stamp"
+    "boxed_stamp",
+    "bracket_frame"
   ]
 }
