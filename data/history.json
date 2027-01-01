@@ -53,7 +53,6 @@
     "EGO vs HUMBLE"
   ],
   "recent_scenes": [
-    "rising_water",
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
@@ -63,7 +62,8 @@
     "spike_pit",
     "wall_breaker",
     "burning_rope",
-    "laser_gates"
+    "laser_gates",
+    "moving_platforms"
   ],
   "uploads": [
     {
@@ -1257,14 +1257,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T04:53:32.627667+00:00",
+      "format": "gravity_drop",
+      "dna_fingerprint": "1c5e570fce30",
+      "topic": "EXCUSES vs DISCIPLINE",
+      "youtube": {
+        "video_id": "kcI2iQl7P-o",
+        "url": "https://www.youtube.com/shorts/kcI2iQl7P-o"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "classic",
     "hooded",
     "cape",
     "headband",
-    "visor"
+    "visor",
+    "crowned"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1301,14 +1314,15 @@
     "cobalt_speedlines",
     "pine_scanlines",
     "bronze_speedlines",
-    "indigo_speedlines"
+    "indigo_speedlines",
+    "emerald_stars"
   ],
   "recent_modes": [
     2,
-    2,
     3,
     2,
     3,
+    2,
     2
   ],
   "recent_trends": [
@@ -1342,9 +1356,10 @@
     "stop procrastination hypnosis",
     "discipline mindset podcast",
     "discipline mindset shorts",
-    "stop procrastinating motivation"
+    "stop procrastinating motivation",
+    "yoga and fitness discipline"
   ],
-  "last_format": "split_versus",
+  "last_format": "gravity_drop",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1359,23 +1374,24 @@
     "efba3de0d400",
     "6dbb54364730",
     "7043580b25c9",
-    "f307647497b0"
+    "f307647497b0",
+    "1c5e570fce30"
   ],
   "recent_formats": [
-    "gate_sprint",
     "story",
     "gravity_drop",
     "bar_chart_race",
     "isometric_stairs",
     "horizontal_battle",
     "pendulum_bridge",
-    "split_versus"
+    "split_versus",
+    "gravity_drop"
   ],
   "recent_color_modes": [
-    "deep_dark",
     "cyber_dusk",
     "duotone_gradient",
-    "pastel_slate"
+    "pastel_slate",
+    "noir_high_contrast"
   ],
   "recent_patterns": [
     "radar_waves",
@@ -1385,23 +1401,24 @@
     "circuit_traces",
     "starfield_constellation",
     "minimal_paper",
-    "sunburst_rays"
+    "sunburst_rays",
+    "aurora_ribbons"
   ],
   "recent_heads": [
-    "hollow_ring",
     "circle",
     "cape_hero",
     "crowned",
     "hex_head",
     "visor_head",
     "aura_orb",
-    "scarf_flow"
+    "scarf_flow",
+    "minimal_dot"
   ],
   "recent_title_styles": [
-    "underline_bar",
     "pill_badge",
     "bracket_frame",
     "top_ticker",
-    "editorial_left"
+    "editorial_left",
+    "floating_clean"
   ]
 }
