@@ -53,7 +53,6 @@
     "EGO vs HUMBLE"
   ],
   "recent_scenes": [
-    "moving_trains",
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
@@ -63,7 +62,8 @@
     "burning_rope",
     "laser_gates",
     "moving_platforms",
-    "rising_water"
+    "rising_water",
+    "steep_climb"
   ],
   "uploads": [
     {
@@ -1283,14 +1283,27 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T12:44:33.753929+00:00",
+      "format": "isometric_stairs",
+      "dna_fingerprint": "04ad022cd110",
+      "topic": "IGNORE AI vs USE AI vs BUILD WITH AI",
+      "youtube": {
+        "video_id": "nI8PjhiERi0",
+        "url": "https://www.youtube.com/shorts/nI8PjhiERi0"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "cape",
     "headband",
     "visor",
     "crowned",
-    "classic"
+    "classic",
+    "hooded"
   ],
   "recent_themes": [
     "obsidian_dots",
@@ -1329,14 +1342,15 @@
     "bronze_speedlines",
     "indigo_speedlines",
     "emerald_stars",
-    "indigo_chevrons"
+    "indigo_chevrons",
+    "indigo_scanlines"
   ],
   "recent_modes": [
-    3,
     2,
     3,
     2,
     2,
+    3,
     3
   ],
   "recent_trends": [
@@ -1372,9 +1386,10 @@
     "discipline mindset shorts",
     "stop procrastinating motivation",
     "yoga and fitness discipline",
-    "productivity tips best products 2026"
+    "productivity tips best products 2026",
+    "ai productivity coach"
   ],
-  "last_format": "vertical_tower",
+  "last_format": "isometric_stairs",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1391,23 +1406,24 @@
     "7043580b25c9",
     "f307647497b0",
     "1c5e570fce30",
-    "65bc06c0478d"
+    "65bc06c0478d",
+    "04ad022cd110"
   ],
   "recent_formats": [
-    "gravity_drop",
     "bar_chart_race",
     "isometric_stairs",
     "horizontal_battle",
     "pendulum_bridge",
     "split_versus",
     "gravity_drop",
-    "vertical_tower"
+    "vertical_tower",
+    "isometric_stairs"
   ],
   "recent_color_modes": [
-    "duotone_gradient",
     "pastel_slate",
     "noir_high_contrast",
-    "deep_dark"
+    "deep_dark",
+    "pastel_slate"
   ],
   "recent_patterns": [
     "radar_waves",
@@ -1419,23 +1435,24 @@
     "minimal_paper",
     "sunburst_rays",
     "aurora_ribbons",
-    "floating_shards"
+    "floating_shards",
+    "topo_contours"
   ],
   "recent_heads": [
-    "cape_hero",
     "crowned",
     "hex_head",
     "visor_head",
     "aura_orb",
     "scarf_flow",
     "minimal_dot",
-    "rounded_square"
+    "rounded_square",
+    "visor_head"
   ],
   "recent_title_styles": [
-    "bracket_frame",
     "top_ticker",
     "editorial_left",
     "floating_clean",
-    "diagonal_banner"
+    "diagonal_banner",
+    "pill_badge"
   ]
 }
