@@ -54,7 +54,6 @@
     "SCROLL vs CREATE"
   ],
   "recent_scenes": [
-    "breaking_bridge",
     "spike_pit",
     "wall_breaker",
     "burning_rope",
@@ -64,7 +63,8 @@
     "steep_climb",
     "moving_trains",
     "collapsing_bridge",
-    "falling_floor"
+    "falling_floor",
+    "rolling_boulder"
   ],
   "uploads": [
     {
@@ -1349,17 +1349,29 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T08:38:46.303775+00:00",
+      "format": "vertical_tower",
+      "dna_fingerprint": "b9f9c887924b",
+      "topic": "WAIT vs EXECUTE",
+      "youtube": {
+        "video_id": "mJdq8gnL94g",
+        "url": "https://www.youtube.com/shorts/mJdq8gnL94g"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "classic",
     "hooded",
     "cape",
     "headband",
-    "visor"
+    "visor",
+    "crowned"
   ],
   "recent_themes": [
-    "indigo_grid",
     "dusk_speedlines",
     "steel_hex_mist",
     "bronze_dots",
@@ -1398,15 +1410,16 @@
     "indigo_scanlines",
     "emerald_hex_mist",
     "indigo_hex_mist",
-    "slate_speedlines"
+    "slate_speedlines",
+    "steel_radar"
   ],
   "recent_modes": [
-    2,
     3,
     3,
     2,
     3,
-    3
+    3,
+    2
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1445,9 +1458,10 @@
     "ai productivity coach",
     "self improvement videos",
     "success habits and mindset",
-    "money habits book"
+    "money habits book",
+    "success habits podcast"
   ],
-  "last_format": "gravity_drop",
+  "last_format": "vertical_tower",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1470,26 +1484,26 @@
     "94846a2f1eaf",
     "44d3feefe88e",
     "a4d1727bf68a",
-    "a58b2904545c"
+    "a58b2904545c",
+    "b9f9c887924b"
   ],
   "recent_formats": [
-    "split_versus",
     "gravity_drop",
     "vertical_tower",
     "isometric_stairs",
     "story",
     "pendulum_bridge",
     "horizontal_battle",
-    "gravity_drop"
+    "gravity_drop",
+    "vertical_tower"
   ],
   "recent_color_modes": [
-    "cyber_dusk",
     "light_editorial",
     "noir_high_contrast",
-    "deep_dark"
+    "deep_dark",
+    "cyber_dusk"
   ],
   "recent_patterns": [
-    "vertical_rain",
     "circuit_traces",
     "starfield_constellation",
     "minimal_paper",
@@ -1500,23 +1514,24 @@
     "halftone_dots",
     "vertical_rain",
     "starfield_constellation",
-    "diagonal_blocks"
+    "diagonal_blocks",
+    "drift_bokeh"
   ],
   "recent_heads": [
-    "scarf_flow",
     "minimal_dot",
     "rounded_square",
     "visor_head",
     "circle",
     "hex_head",
     "crowned",
-    "cape_hero"
+    "cape_hero",
+    "visor_head"
   ],
   "recent_title_styles": [
-    "pill_badge",
     "boxed_stamp",
     "bracket_frame",
     "editorial_left",
-    "underline_bar"
+    "underline_bar",
+    "boxed_stamp"
   ]
 }
