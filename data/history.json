@@ -52,10 +52,10 @@
     "DRIFT vs AIM",
     "EGO vs HUMBLE",
     "SCROLL vs CREATE",
-    "TALENT vs DISCIPLINE"
+    "TALENT vs DISCIPLINE",
+    "FAKE vs REAL"
   ],
   "recent_scenes": [
-    "burning_rope",
     "laser_gates",
     "moving_platforms",
     "rising_water",
@@ -65,7 +65,8 @@
     "falling_floor",
     "rolling_boulder",
     "breaking_bridge",
-    "spike_pit"
+    "spike_pit",
+    "wall_breaker"
   ],
   "uploads": [
     {
@@ -1389,17 +1390,29 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T20:27:07.161314+00:00",
+      "format": "isometric_stairs",
+      "dna_fingerprint": "1c132210b98b",
+      "topic": "FAKE vs REAL",
+      "youtube": {
+        "video_id": "5JhAEXI68t0",
+        "url": "https://www.youtube.com/shorts/5JhAEXI68t0"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "headband",
     "visor",
     "crowned",
     "classic",
-    "hooded"
+    "hooded",
+    "cape"
   ],
   "recent_themes": [
-    "bronze_dots",
     "cobalt_stars",
     "slate_pillars",
     "plum_speedlines",
@@ -1438,18 +1451,18 @@
     "slate_speedlines",
     "steel_radar",
     "indigo_stars",
-    "pine_pillars"
+    "pine_pillars",
+    "steel_scanlines"
   ],
   "recent_modes": [
-    2,
     3,
     3,
     2,
     2,
-    3
+    3,
+    2
   ],
   "recent_trends": [
-    "self improvement tips",
     "study motivation compilation",
     "rich vs poor vs giga rich",
     "ai productivity app",
@@ -1488,9 +1501,10 @@
     "money habits book",
     "success habits podcast",
     "raul cimas",
-    "ai productivity music"
+    "ai productivity music",
+    "self improvement for women"
   ],
-  "last_format": "split_versus",
+  "last_format": "isometric_stairs",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1516,26 +1530,26 @@
     "a58b2904545c",
     "b9f9c887924b",
     "dcc2272fae2b",
-    "1f440985b2ac"
+    "1f440985b2ac",
+    "1c132210b98b"
   ],
   "recent_formats": [
-    "isometric_stairs",
     "story",
     "pendulum_bridge",
     "horizontal_battle",
     "gravity_drop",
     "vertical_tower",
     "radial_arena",
-    "split_versus"
+    "split_versus",
+    "isometric_stairs"
   ],
   "recent_color_modes": [
-    "deep_dark",
     "cyber_dusk",
     "light_editorial",
-    "deep_dark"
+    "deep_dark",
+    "duotone_gradient"
   ],
   "recent_patterns": [
-    "minimal_paper",
     "sunburst_rays",
     "aurora_ribbons",
     "floating_shards",
@@ -1546,23 +1560,24 @@
     "diagonal_blocks",
     "drift_bokeh",
     "hex_lattice",
-    "falling_embers"
+    "falling_embers",
+    "radar_waves"
   ],
   "recent_heads": [
-    "visor_head",
     "circle",
     "hex_head",
     "crowned",
     "cape_hero",
     "visor_head",
     "halo_head",
-    "aura_orb"
+    "aura_orb",
+    "rounded_square"
   ],
   "recent_title_styles": [
-    "editorial_left",
     "underline_bar",
     "boxed_stamp",
     "bracket_frame",
-    "floating_clean"
+    "floating_clean",
+    "editorial_left"
   ]
 }
