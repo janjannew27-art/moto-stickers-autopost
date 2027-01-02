@@ -55,7 +55,6 @@
     "TALENT vs DISCIPLINE"
   ],
   "recent_scenes": [
-    "wall_breaker",
     "burning_rope",
     "laser_gates",
     "moving_platforms",
@@ -65,7 +64,8 @@
     "collapsing_bridge",
     "falling_floor",
     "rolling_boulder",
-    "breaking_bridge"
+    "breaking_bridge",
+    "spike_pit"
   ],
   "uploads": [
     {
@@ -1376,17 +1376,29 @@
       "facebook": {
         "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:30:56.490305+00:00",
+      "format": "split_versus",
+      "dna_fingerprint": "1f440985b2ac",
+      "topic": "IGNORE AI vs USE AI vs BUILD WITH AI",
+      "youtube": {
+        "video_id": "wA1trHZSAgk",
+        "url": "https://www.youtube.com/shorts/wA1trHZSAgk"
+      },
+      "facebook": {
+        "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/61592499360578/video_reels"
+      }
     }
   ],
   "recent_characters": [
-    "cape",
     "headband",
     "visor",
     "crowned",
-    "classic"
+    "classic",
+    "hooded"
   ],
   "recent_themes": [
-    "steel_hex_mist",
     "bronze_dots",
     "cobalt_stars",
     "slate_pillars",
@@ -1425,15 +1437,16 @@
     "indigo_hex_mist",
     "slate_speedlines",
     "steel_radar",
-    "indigo_stars"
+    "indigo_stars",
+    "pine_pillars"
   ],
   "recent_modes": [
-    3,
     2,
     3,
     3,
     2,
-    2
+    2,
+    3
   ],
   "recent_trends": [
     "self improvement tips",
@@ -1474,9 +1487,10 @@
     "success habits and mindset",
     "money habits book",
     "success habits podcast",
-    "raul cimas"
+    "raul cimas",
+    "ai productivity music"
   ],
-  "last_format": "radial_arena",
+  "last_format": "split_versus",
   "recent_stories": [
     "look_up",
     "drop_the_weight",
@@ -1501,26 +1515,26 @@
     "a4d1727bf68a",
     "a58b2904545c",
     "b9f9c887924b",
-    "dcc2272fae2b"
+    "dcc2272fae2b",
+    "1f440985b2ac"
   ],
   "recent_formats": [
-    "vertical_tower",
     "isometric_stairs",
     "story",
     "pendulum_bridge",
     "horizontal_battle",
     "gravity_drop",
     "vertical_tower",
-    "radial_arena"
+    "radial_arena",
+    "split_versus"
   ],
   "recent_color_modes": [
-    "noir_high_contrast",
     "deep_dark",
     "cyber_dusk",
-    "light_editorial"
+    "light_editorial",
+    "deep_dark"
   ],
   "recent_patterns": [
-    "starfield_constellation",
     "minimal_paper",
     "sunburst_rays",
     "aurora_ribbons",
@@ -1531,23 +1545,24 @@
     "starfield_constellation",
     "diagonal_blocks",
     "drift_bokeh",
-    "hex_lattice"
+    "hex_lattice",
+    "falling_embers"
   ],
   "recent_heads": [
-    "rounded_square",
     "visor_head",
     "circle",
     "hex_head",
     "crowned",
     "cape_hero",
     "visor_head",
-    "halo_head"
+    "halo_head",
+    "aura_orb"
   ],
   "recent_title_styles": [
-    "bracket_frame",
     "editorial_left",
     "underline_bar",
     "boxed_stamp",
-    "bracket_frame"
+    "bracket_frame",
+    "floating_clean"
   ]
 }
